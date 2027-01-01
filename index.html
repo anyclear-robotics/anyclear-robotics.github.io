@@ -11,7 +11,7 @@
   <meta property="og:title" content="AnyClear — Learning to Coordinate Motion and Posture for 3D Clearance Across Robot Morphologies" />
   <meta property="og:description" content="One frozen 639K-parameter differentiable body-schema policy controlling 15+ robots across land, air, sea, 14 DoF, and 10 orders of magnitude in mass in microseconds." />
   <meta property="og:image" content="https://anyclear-robotics.github.io/assets/media/hero_montage.webp" />
-  <link rel="stylesheet" href="assets/css/site.css?v=119" />
+  <link rel="stylesheet" href="assets/css/site.css?v=120" />
 </head>
 <body>
   <div id="scrollProgress" class="scroll-progress" aria-hidden="true"></div>
@@ -35,7 +35,7 @@
           <a href="#closer" data-i18n-html="menu_08">Take a closer look <span>09</span></a>
           <a href="#compare" data-i18n-html="menu_09">15-URDF Benchmark <span>10</span></a>
           <a href="#sota-bench" data-i18n-html="menu_sota">SOTA Planners <span>11</span></a>
-          <a href="#onboard-esdf" data-i18n-html="menu_p1">Zero-Privilege ESDF <span>12</span></a>
+          <a href="#onboard-esdf" data-i18n-html="menu_p1">Simulated 3D ESDF <span>12</span></a>
           <a href="#why" data-i18n-html="menu_10">Why it works <span>13</span></a>
           <a href="#side" data-i18n-html="menu_11">Side by side <span>14</span></a>
           <a href="#faq" data-i18n-html="menu_12">Questions? Answers. <span>15</span></a>
@@ -44,7 +44,7 @@
       </div>
       <a class="pill out hide-sm" href="#sota-bench" data-i18n="nav_sota">Baselines</a>
       <a class="pill out hide-sm" href="#theory" data-i18n="nav_theory">Theory</a>
-      <a class="pill out hide-sm" href="assets/AnyClear_arXiv_v1.pdf?v=119" target="_blank" rel="noopener" data-i18n="nav_paper">Paper PDF</a>
+      <a class="pill out hide-sm" href="assets/AnyClear_arXiv_v1.pdf?v=120" target="_blank" rel="noopener" data-i18n="nav_paper">Paper PDF</a>
       <a class="pill solid" href="#demo" data-i18n="nav_try">Try it</a>
     </div>
   </nav>
@@ -69,7 +69,7 @@
               One 639K unified policy · 100.0% across 4.17×10⁹× mass &amp; 5–14 DoF.
               <span>97.5% Train-12 passage (98.1% pooled) vs. 46.0% BoT-PPO · C++17: 10.4 µs (Pi) / 252 µs (Unified).</span>
             </p>
-            <a class="cta" href="assets/AnyClear_arXiv_v1.pdf?v=119" target="_blank" rel="noopener" data-i18n="hero_cta">Paper PDF</a>
+            <a class="cta" href="assets/AnyClear_arXiv_v1.pdf?v=120" target="_blank" rel="noopener" data-i18n="hero_cta">Paper PDF</a>
           </div>
           <button id="heroPlayBtn" class="vbtn" aria-label="Play or pause hero montage">
             <svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor"><rect x="3" y="2.5" width="3.5" height="11" rx="1"/><rect x="9.5" y="2.5" width="3.5" height="11" rx="1"/></svg>
@@ -280,7 +280,7 @@
             <video id="v3FlappingVideo" class="lazy-vid" data-src="assets/media/flapping_3tier_zeroshot.mp4?v=98" poster="assets/media/flapping_3tier_zeroshot.webp?v=98" autoplay muted loop playsinline preload="metadata"></video>
           </div>
           <div class="unif-scale-foot">
-            <p id="v3FlappingCap" class="unif-scale-cap" data-i18n-html="unif_flap_cap"><strong>4-Tier authentic bio-flapping 3D ∞ circuits (259 mg → 12.45 g → 93 g → 421 g · identical frozen weights):</strong> Left — <strong>Harvard RoboBee X-Wing</strong> (259 mg · 90.0%, beside 23.25 mm €1 coin); Center — <strong>Purdue Hummingbird FWMAV</strong> (12.45 g · 92.5%, beside €1 coin); Right — <strong>Bird-3 Ornithopter</strong> (421 g · 1.14 m · 391k-tri CAD · 97.5%); plus <strong>exact-parameter Bat Bot B2</strong> (93.0 g · 46.9 cm · 172 CAD meshes · 2,000 Hz 324-tri BEMT real flapping aero: <strong>97.5%</strong> vs. 75.0% w/o Π vs. 0.0% level-wing, and <strong>100.0%</strong> on articulated 6-DoF). Pooled 160-episode zero-shot: <strong>95.0%</strong> vs. 63.1% w/o Π (<strong>+31.9 pp</strong>; <strong>1.16×10<sup>10</sup>×</strong> to 3,000 t).</p>
+            <p id="v3FlappingCap" class="unif-scale-cap" data-i18n-html="unif_flap_cap"><strong>Three separated bio-flapping evaluations (Table S3):</strong> (1) 4-tier cycle-averaged URDF ladder (RoboBee 259 mg, Hummingbird 12.45 g, Bird-3 421 g, simplified B2 93 g): <strong>AnyClear-Pi 152/160 (95.0%)</strong> and <strong>AnyClear-Unified 154/160 (96.2%</strong>: 36, 40, 40, 38 of 40) vs. 101/160 w/o Π; (2) independent 6-DoF B2 tree: <strong>Unified 40/40 (100.0%)</strong>; (3) single-gate 2,000 Hz unsteady BEMT (212 vertices + chest center): <strong>Pi 39/40 (97.5%)</strong> and <strong>Unified 35/40 (87.5%)</strong> vs. 0/40 level-wing. The continuous 4-gate 3D ∞ video is a separate handcrafted L1 visual demonstration.</p>
           </div>
         </div>
         <div class="fig-toolbar">
@@ -288,9 +288,9 @@
           <button id="v3ExpandBtn" class="fig-action-btn" type="button" data-i18n="expand_fig">Inspect full figure ↗</button>
         </div>
         <div id="figFrame" class="fig-frame" title="Click to inspect full-resolution figure">
-          <img id="v3PillarImg" src="assets/media/fig_v3_pi_invariance_scale.webp?v=119" alt="AnyClear Pillar Verification Figure" style="width:100%;height:auto;display:block;" />
+          <img id="v3PillarImg" src="assets/media/fig_v3_pi_invariance_scale.webp?v=120" alt="AnyClear Pillar Verification Figure" style="width:100%;height:auto;display:block;" />
           <div id="v3PillarSubImgWrap" style="display:none;margin-top:16px;padding-top:16px;border-top:1px solid var(--hair);">
-            <img id="v3PillarSubImg" src="assets/media/fig_v3_morse_lambda_crit.webp?v=119" alt="Theorem 7 Morse Homotopy Phase Transition" style="width:100%;height:auto;display:block;" />
+            <img id="v3PillarSubImg" src="assets/media/fig_v3_morse_lambda_crit.webp?v=120" alt="Theorem 7 Morse Homotopy Phase Transition" style="width:100%;height:auto;display:block;" />
           </div>
         </div>
       </div>
@@ -584,16 +584,16 @@
         <div id="archSeg" class="fseg" role="tablist" aria-label="Switch manuscript overview figure">
           <button class="active" data-arch="fig2" data-i18n="arch_fig2">System Architecture (Fig. 2)</button>
           <button data-arch="fig1" data-i18n="arch_fig1">15-URDF Overview (Fig. 1)</button>
-          <button data-arch="fig10" data-i18n="arch_fig10">Gravity &amp; Flapping Plate (Fig. 6)</button>
+          <button data-arch="fig10" data-i18n="arch_fig10">Gravity &amp; Flapping Plate (Fig. 7)</button>
         </div>
         <div class="arch-links">
           <button id="archExpandBtn" class="fig-action-btn" type="button" data-i18n="expand_fig">Inspect full figure ↗</button>
-          <a id="archPdfLink" href="assets/media/fig2_anyclear_v3_architecture.pdf?v=119" target="_blank" rel="noopener" class="fig-action-btn" data-i18n="arch_pdf">Vector PDF ↗</a>
+          <a id="archPdfLink" href="assets/media/fig2_anyclear_v3_architecture.pdf?v=120" target="_blank" rel="noopener" class="fig-action-btn" data-i18n="arch_pdf">Vector PDF ↗</a>
         </div>
       </div>
 
       <div id="archFigFrame" class="arch-plate" title="Click to inspect full-resolution manuscript figure">
-        <img id="archFigImg" src="assets/media/fig2_anyclear_v3_architecture.webp?v=119" alt="Unified AnyClear System Architecture (Fig. 2)" style="width:100%;height:auto;display:block;" />
+        <img id="archFigImg" src="assets/media/fig2_anyclear_v3_architecture.webp?v=120" alt="Unified AnyClear System Architecture (Fig. 2)" style="width:100%;height:auto;display:block;" />
       </div>
       <p id="archFigCap" class="arch-cap"><strong>Fig. 2 · Unified AnyClear architecture &amp; teacher-free differentiable training.</strong> (a) Boot-time URDF Auto-Encoder Φ<sub>ω</sub> (0.078 ms), single 639.2K unified policy π<sub>θ</sub> (4-layer FiLM + 2-layer Tree-GNN + 4-head attn + exact Reynolds <i>Z</i><sub>2</sub> symmetrization ½(<i>f</i>+<i>Sf</i>∘<i>R</i>) with 0.0 error + Jacobian projection <i>w</i><sub>k</sub>; 252 µs Go2 / 173–536 µs ARM64 C++17; compact 363K Π-MLP fast path 10.4 µs), and Froude-invariant real-gravity Wrench-CBF (0.14 µs C++17) before 200 Hz RK4 closed-loop execution. (b) Analytic BPTT across 256 heterogeneous URDFs/batch combining 3D ESDF ↔ Smooth-SAT clearance with Morse-index homotopy saddle escape and epistemic PNR halting.</p>
     </div>
@@ -612,7 +612,7 @@
         <div id="theoryTabs" class="fseg th-tabs" role="tablist" aria-label="Select theoretical derivation topic"></div>
         <div class="th-actions">
           <button id="theoryExpandBtn" class="fig-action-btn" type="button" data-i18n="th_expand_all">Expand all proofs</button>
-          <a class="fig-action-btn th-pdf-btn" href="assets/AnyClear_arXiv_v1.pdf?v=119" target="_blank" rel="noopener" data-i18n="th_pdf">Full Paper &amp; Proofs PDF ↗</a>
+          <a class="fig-action-btn th-pdf-btn" href="assets/AnyClear_arXiv_v1.pdf?v=120" target="_blank" rel="noopener" data-i18n="th_pdf">Full Paper &amp; Proofs PDF ↗</a>
         </div>
       </div>
 
@@ -795,7 +795,7 @@
         </div>
         <div class="sb-actions">
           <button id="sotaExpandFigBtn" class="fig-action-btn" type="button" data-i18n="sota_fig_expand">Expand Retina ↗</button>
-          <a href="assets/media/fig_sota_planners_comparison.pdf?v=119" target="_blank" rel="noopener" class="fig-action-btn" data-i18n="sota_fig_pdf">Vector PDF ↗</a>
+          <a href="assets/media/fig_sota_planners_comparison.pdf?v=120" target="_blank" rel="noopener" class="fig-action-btn" data-i18n="sota_fig_pdf">Vector PDF ↗</a>
         </div>
       </div>
 
@@ -832,8 +832,8 @@
   <section id="onboard-esdf" class="sec band">
     <div class="wrap rv">
       <div class="story-head">
-        <p class="eyebrow" data-i18n="p1_eye">Simulated Noisy 3D Range Sensing · 4,960 (Pi) / 4,612 (Unified) ESDF Episodes</p>
-        <h2 class="hl-head" data-i18n-html="p1_head">No privileged OBBs. Any onboard 3D sensor → live 3D ESDF.</h2>
+        <p class="eyebrow" data-i18n="p1_eye">Simulated Range Sensing Without Obstacle Boxes · 4,960 (Pi) / 4,612 (Unified) Runs</p>
+        <h2 class="hl-head" data-i18n-html="p1_head">Simulated range sensing → live 3D ESDF.</h2>
         <p class="story-lede" data-i18n-html="p1_lede">
           Every obstacle OBB, gate dimension, and tilt is replaced by simulated noisy range sensing for the <strong>frozen AnyClear policy (zero retraining)</strong> while ego-state, goal, disturbance, and (in the standard T3 suite) visibility flags remain simulator-provided; a separate depth-based synthetic-occlusion trigger achieves 0/225 clear triggers and 0/75 missed episodes yet reaches 8-tick low-speed exit in only 20/75 (Unified) and 43/75 (Pi) runs, and Train-12 passage drops to 157/180 (87.2%, Scout Mini T2: 0/5). Decoupled from sensor hardware—compatible with <strong>lightweight stereo RGB-D cameras</strong> on agile aerial drones, <strong>solid-state LiDAR / RGB-D</strong> on legged and ground robots, or <strong>imaging sonar</strong> subsea—noisy simulated 3D range returns (116°×84° FoV, <strong>σ = 1.5 cm</strong>, 3% dropout, 1% speckles, <strong>60 ms FIFO latency</strong>) fuse into an incremental local 3D ESDF (20.4 ms async map update) with online YZ-PCA aperture detection and Theorem 6 sphere covers. With analytical tree-ESDF pullback (2.72 ms Python), <strong>AnyClear-Unified (639K)</strong> lifts zero-privilege Real-12 from 83.5% (401/480) to <strong>90.4% (217/240, +6.9 pp; WAM-V 37.5%→95.0%)</strong>, Novel-3 to <strong>98.3% (59/60)</strong>, 12-riser stairs S1–S4 to <strong>100.0% (200/200)</strong>, 4 non-convex 3D worlds to <strong>100.0% (80/80)</strong>, unseen 7/14-DoF clutter to <strong>100.0% (32/32)</strong>, and the full 4,000-episode Noise×Latency stress matrix from 92.1% (3,683/4,000) to <strong>96.7% (3,866/4,000, +4.6 pp; 94.0% at 5 cm + 180 ms)</strong>.
         </p>
@@ -847,7 +847,7 @@
         </div>
         <div class="sb-actions">
           <button id="p1ExpandFigBtn" class="fig-action-btn" type="button" data-i18n="sota_fig_expand">Expand Retina ↗</button>
-          <a href="assets/media/fig_p1_onboard_esdf.pdf?v=119" target="_blank" rel="noopener" class="fig-action-btn" data-i18n="sota_fig_pdf">Vector PDF ↗</a>
+          <a href="assets/media/fig_p1_onboard_esdf.pdf?v=120" target="_blank" rel="noopener" class="fig-action-btn" data-i18n="sota_fig_pdf">Vector PDF ↗</a>
         </div>
       </div>
 
@@ -855,14 +855,14 @@
 
       <div class="sb-takeaways">
         <div class="sb-tk">
-          <div class="sb-tk-k" data-i18n="p1_tk1_k">Zero-Priv. Real-12 &amp; Novel-3 (Unified)</div>
+          <div class="sb-tk-k" data-i18n="p1_tk1_k">Sim. ESDF Train-12 &amp; Held-out-3 (Unified)</div>
           <div class="sb-tk-v blue" data-i18n-html="p1_tk1_v">90.4% / 98.3% <span>(+6.9 pp vs. 363K Pi)</span></div>
-          <div class="sb-tk-s" data-i18n="p1_tk1_s">Analytical ESDF pullback (2.72 ms) lifts WAM-V 37.5%→95.0%, holds Forklift/Hexapod at 100.0% (Snake 95.0%), +34.4 pp above privileged BoT-BPTT.</div>
+          <div class="sb-tk-s" data-i18n="p1_tk1_s">T0–T2 passage is 157/180 (87.2%, Scout Mini T2: 0/5) + 60/60 simulator-signaled T3; Held-out-3 passage 44/45 (97.8%) + 15/15 T3.</div>
         </div>
         <div class="sb-tk">
           <div class="sb-tk-k" data-i18n="p1_tk2_k">12-Riser Stairs &amp; 7/14-DoF ESDF</div>
           <div class="sb-tk-v" data-i18n-html="p1_tk2_v">100.0% / 100.0% <span>Unified Stairs / 7–14 DoF</span></div>
-          <div class="sb-tk-s" data-i18n="p1_tk2_s">Zero-privilege Unified hits 100.0% (200/200) on 12-riser stairs S1–S4 (+2.5 pp vs. 363K; +50 pp vs. priv. SCAN/SUPER) and 100.0% (32/32) on 7/14-DoF.</div>
+          <div class="sb-tk-s" data-i18n="p1_tk2_s">Simulated-range Unified reaches 100.0% (200/200) on prescribed-z stairs S1–S4 (Pi 195/200) and 100.0% (32/32) on 7/14-DoF vs. 16/32 closed-loop Nominal.</div>
         </div>
         <div class="sb-tk">
           <div class="sb-tk-k" data-i18n="p1_tk3_k">4 Non-Convex 3D Worlds</div>
@@ -1021,7 +1021,7 @@
 
         <details>
           <summary data-i18n-html="faq_q3">Were the 3,000 kg Forklift, 6-Legged Hexapod, and Snake Crawler really never seen in training? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 9l6 6 6-6"/></svg></summary>
-          <p class="faq-ans" data-i18n-html="faq_a3"><strong>100% unseen.</strong> Their <code>.urdf</code> files are never loaded during training. Training uses only the 12 real URDFs (0.72 kg to 310 kg) plus a procedural 7-archetype synthetic URDF tree generator so Φ<sub>ω</sub> learns continuous articulated kinematic structure rather than memorizing 12 templates. At deployment, the frozen weights achieve <strong>100.0% (120/120 MuJoCo episodes, 0.0% collision)</strong> across all three unseen topologies.</p>
+          <p class="faq-ans" data-i18n-html="faq_a3"><strong>The three morphologies were excluded from gradient training.</strong> Their <code>.urdf</code> files are never sampled during BPTT optimization (which uses the 12 training URDFs plus procedural synthetic kinematic trees). Validation results on held-out and extreme-scale suites informed checkpoint selection during development. On the frozen final archive, they reach 90/90 passage and 30/30 simulator-signaled T3 trials.</p>
         </details>
 
         <details>
@@ -1062,7 +1062,7 @@
       <p class="affil" data-i18n="cite_affil">School of Automation, Beijing Institute of Technology, Beijing, China · Code &amp; Weights Coming Soon</p>
 
       <div class="paper-btns">
-        <a class="btn" href="assets/AnyClear_arXiv_v1.pdf?v=119" target="_blank" rel="noopener" data-i18n="cite_theory_pdf">Paper PDF</a>
+        <a class="btn" href="assets/AnyClear_arXiv_v1.pdf?v=120" target="_blank" rel="noopener" data-i18n="cite_theory_pdf">Paper PDF</a>
         <button class="btn outline" data-open-film data-i18n="cite_video">Supplementary Video 1</button>
       </div>
 
@@ -1106,12 +1106,12 @@
     </div>
   </dialog>
 
-  <script src="assets/data/anyclear_site_data.js?v=97"></script>
+  <script src="assets/data/anyclear_site_data.js?v=120"></script>
   <script src="assets/data/anyclear_weights_v3.js?v=97"></script>
-  <script src="assets/data/anyclear_theory_data.js?v=119"></script>
-  <script src="assets/data/anyclear_sota_planners.js?v=97"></script>
+  <script src="assets/data/anyclear_theory_data.js?v=120"></script>
+  <script src="assets/data/anyclear_sota_planners.js?v=120"></script>
   <script src="assets/data/anyclear_p1_onboard.js?v=97"></script>
-  <script src="assets/js/i18n.js?v=119"></script>
-  <script src="assets/js/site.js?v=119"></script>
+  <script src="assets/js/i18n.js?v=120"></script>
+  <script src="assets/js/site.js?v=120"></script>
 </body>
 </html>
