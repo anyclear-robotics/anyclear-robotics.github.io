@@ -612,7 +612,7 @@
         <div id="theoryTabs" class="fseg th-tabs" role="tablist" aria-label="Select theoretical derivation topic"></div>
         <div class="th-actions">
           <button id="theoryExpandBtn" class="fig-action-btn" type="button" data-i18n="th_expand_all">Expand all proofs</button>
-          <a class="fig-action-btn th-pdf-btn" href="assets/AnyClear_arXiv_v1.pdf" target="_blank" rel="noopener" data-i18n="th_pdf">Full Paper &amp; Proofs PDF (31 pp) ↗</a>
+          <a class="fig-action-btn th-pdf-btn" href="assets/AnyClear_arXiv_v1.pdf" target="_blank" rel="noopener" data-i18n="th_pdf">Full Paper &amp; Proofs PDF ↗</a>
         </div>
       </div>
 
@@ -822,7 +822,7 @@
         <div class="sb-tk">
           <div class="sb-tk-k" data-i18n="sota_tk4_k">Same-Core C++17 vs. C++17 Baselines</div>
           <div class="sb-tk-v" data-i18n-html="sota_tk4_v">9.7 µs / 252 µs <span>(363K / 639K)</span></div>
-          <div class="sb-tk-s" data-i18n="sota_tk4_s">363K C++17 (9.7 µs / 16.4 µs E2E) beats C++17 MPPI by 62.3×; 639K Unified runs 173–536 µs ARM64 (Go2 252 µs, 3.97 kHz, 12/12 closed-loop).</div>
+          <div class="sb-tk-s" data-i18n="sota_tk4_s">363K C++17 (9.7 µs / 16.4 µs E2E) beats C++17 MPPI by 62.3×; 639K Unified runs 173–536 µs ARM64 (Go2 252 µs, 3.97 kHz).</div>
         </div>
       </div>
     </div>
@@ -993,7 +993,7 @@
           <h4 data-i18n="side_r6_h">Single-thread CPU latency (Same-Language C++17)</h4>
           <div class="ccols">
             <div><div class="cval" data-i18n="side_r6_bv">434–642 µs (C++17)</div><div class="csub" data-i18n="side_r6_bs">Same-kernel C++17 iLQR (434 µs) · MPPI (634 µs) · BIT* (642 µs)</div></div>
-            <div><div class="cval accent" data-i18n="side_r6_ov">9.7 µs / 252 µs C++17</div><div class="csub" data-i18n="side_r6_os">363K Pi (103 kHz · 16.4 µs E2E) · 639K Unified Go2 252 µs (3.97 kHz · 12/12 Go2 EDU)</div></div>
+            <div><div class="cval accent" data-i18n="side_r6_ov">9.7 µs / 252 µs C++17</div><div class="csub" data-i18n="side_r6_os">363K Pi (103 kHz · 16.4 µs E2E) · 639K Unified Go2 252 µs (3.97 kHz · ARM64)</div></div>
           </div>
         </div>
       </div>
@@ -1036,7 +1036,7 @@
 
         <details>
           <summary data-i18n-html="faq_q6">How fast does the policy run at deployment on a robot’s onboard CPU? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 9l6 6 6-6"/></svg></summary>
-          <p class="faq-ans" data-i18n-html="faq_a6">In our zero-dependency C++17 runtime (&lt;6×10<sup>−7</sup> parity vs. PyTorch, zero C++ <i>Z</i><sub>2</sub> error): the compact 363K Π-MLP executes in <strong>9.68 µs (103.3 kHz)</strong> with a <strong>0.12 µs</strong> Wrench-CBF and <strong>16.42 µs (60.9 kHz)</strong> full closed-loop tick (62.3× faster than C++17 MPPI); the unified 639.2K <strong>AnyClear-Unified</strong> graph policy executes in <strong>173–536 µs on ARM64</strong> (FPV 173 µs / Go2 252 µs / Hexapod 320 µs / 14-DoF 536 µs; 192–754 µs on Linux x86-64) and passes <strong>12/12</strong> offline noisy point-cloud validation scenarios on the Unitree Go2 EDU deployment package.</p>
+          <p class="faq-ans" data-i18n-html="faq_a6">In our zero-dependency C++17 runtime (&lt;6×10<sup>−7</sup> parity vs. PyTorch, zero C++ <i>Z</i><sub>2</sub> error): the compact 363K Π-MLP executes in <strong>9.68 µs (103.3 kHz)</strong> with a <strong>0.12 µs</strong> Wrench-CBF and <strong>16.42 µs (60.9 kHz)</strong> full closed-loop tick (62.3× faster than C++17 MPPI); the unified 639.2K <strong>AnyClear-Unified</strong> graph policy executes in <strong>173–536 µs on ARM64</strong> (FPV 173 µs / Go2 252 µs / Hexapod 320 µs / 14-DoF 536 µs; 192–754 µs on Linux x86-64).</p>
         </details>
       </div>
     </div>
@@ -1062,7 +1062,7 @@
       <p class="affil" data-i18n="cite_affil">School of Automation, Beijing Institute of Technology, Beijing, China · Code &amp; Weights Coming Soon</p>
 
       <div class="paper-btns">
-        <a class="btn" href="assets/AnyClear_arXiv_v1.pdf" target="_blank" rel="noopener" data-i18n="cite_theory_pdf">Paper PDF (31 pp)</a>
+        <a class="btn" href="assets/AnyClear_arXiv_v1.pdf" target="_blank" rel="noopener" data-i18n="cite_theory_pdf">Paper PDF</a>
         <button class="btn outline" data-open-film data-i18n="cite_video">Supplementary Video 1</button>
       </div>
 

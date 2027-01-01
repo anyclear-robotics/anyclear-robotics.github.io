@@ -100,7 +100,7 @@
     th_head: "九条定理，严格证明",
     th_lede: '从严格单调的 15&nbsp;轴净空算子出发，逐条给出尺度相似性、等变运动树、<br class="zh-br" />非凸 3D&nbsp;ESDF 对偶、莫尔斯同伦逃逸及真实重力力矩控制屏障的完整数学推导。',
     th_expand_all: "展开全部证明",
-    th_pdf: "完整论文与证明 PDF（31 页）↗",
+    th_pdf: "完整论文与证明 PDF ↗",
     th_ledger_title: "主要理论结论与实验验证汇总（9 条定理、3 条命题与 7 条推论）",
     th_ledger_hint: "点击任意条目，即可展开对应的定理与完整证明",
     th_lh1: "理论条目",
@@ -247,7 +247,7 @@
     sota_tk3_s: "单权重统一模型在未见 3 构型与 4.17×10⁹ 倍尺度双达 100.0%（Pi 98.8%），较无 Π 的 BoT-BPTT（45.6%）领先 +54.4 pp。",
     sota_tk4_k: "同核同编译器 C++17 实时引擎",
     sota_tk4_v: '9.7 µs / 252 µs <span>（363K / 639K 统一）</span>',
-    sota_tk4_s: "363K 零堆分配 C++17（9.7 µs / 16.4 µs 全链路）快于同核 C++17 MPPI 62.3×；639K 统一模型 ARM64 单核仅 173–536 µs（Go2 252 µs，3.97 kHz，12/12 闭环通过）。",
+    sota_tk4_s: "363K 零堆分配 C++17（9.7 µs / 16.4 µs 全链路）快于同核 C++17 MPPI 62.3×；639K 统一模型 ARM64 单核仅 173–536 µs（Go2 252 µs，3.97 kHz）。",
 
     // Section 10c: Sensor-Agnostic Onboard 3D Sensing -> Online 3D ESDF
     p1_eye: "传感器模态无关机载三维感知 · 5,760 局成对 MuJoCo 实测",
@@ -318,7 +318,7 @@
     side_r6_bv: "434–642 µs（C++17）",
     side_r6_bs: "同核 C++17 iLQR（434 µs）· MPPI（634 µs）· BIT*（642 µs）",
     side_r6_ov: "9.7 µs / 252 µs C++17",
-    side_r6_os: "363K Pi（103 kHz · 16.4 µs 全链路）· 639K 统一 Go2 252 µs（3.97 kHz · Go2 EDU 12/12）",
+    side_r6_os: "363K Pi（103 kHz · 16.4 µs 全链路）· 639K 统一 Go2 252 µs（3.97 kHz · ARM64）",
     side_cta: '查看完整中文理论推导与证明（PDF） <span>›</span>',
 
     // Section 12: FAQ
@@ -334,7 +334,7 @@
     faq_q5: '<span>能否用单一冻结策略同时通控 15 款跨域平台与任意 <i>N</i><sub>q</sub> 自由度机器人？</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 9l6 6 6-6"/></svg>',
     faq_a5: "<strong>完全可以。</strong>命题&nbsp;3 证明双协同压缩在非对称单侧障碍下 0/4 失效；推论&nbsp;8.2 进一步将两套模块化权重（1.90M）合并为<strong>单一 639,175 参数 AnyClear-Unified 模型（压缩 3.0×）</strong>，兼具严格 (<i>G</i><sub>scale</sub> × <i>S<sub>K</sub></i> × <i>Z</i><sub>2</sub>) 群等变（纯 <i>Z</i><sub>2</sub> 误差严格 0.0，三重漂移 ≤ 2.38×10<sup>−7</sup>）与净空雅可比敏感度加权协同投影。在五大 200&nbsp;Hz MuJoCo 基准合计取得 <strong>1,007/1,016（99.1%）</strong>：Real-12 <strong>98.1%</strong>、未见 3 构型 <strong>100.0%</strong>、4.17×10<sup>9</sup> 倍尺度 <strong>100.0%</strong>、未见 5–14 自由度 <strong>100.0%</strong>、三重零样本 <strong>100.0%</strong>；并在纯 NumPy 机载 3D&nbsp;ESDF 下取得 <strong>90.4% / 98.3% / 100.0% / 100.0%</strong>。",
     faq_q6: '部署到实体机器人机载 CPU 上的推理速度有多快？ <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 9l6 6 6-6"/></svg>',
-    faq_a6: "在零依赖 C++17 硬实时引擎（与 PyTorch 误差 &lt;6×10<sup>−7</sup>，C++ <i>Z</i><sub>2</sub> 误差严格 0.0）中：轻量 363K Π-MLP 单核策略仅 <strong>9.68&nbsp;µs（103.3&nbsp;kHz）</strong>、定理&nbsp;9 力矩滤器仅 <strong>0.12&nbsp;µs</strong>、完整闭环仅 <strong>16.42&nbsp;µs（60.9&nbsp;kHz</strong>，快于同核 C++17 MPPI 62.3×）；单权重 639.2K <strong>AnyClear-Unified</strong> 运动树策略在 ARM64 单核仅 <strong>173–536&nbsp;µs</strong>（FPV 173&nbsp;µs / Go2 252&nbsp;µs / 六足 320&nbsp;µs / 14-DoF 536&nbsp;µs；Linux x86-64 192–754&nbsp;µs），并在 Unitree Go2&nbsp;EDU 硬件就绪闭环验证场景全部 <strong>12/12</strong> 通过。",
+    faq_a6: "在零依赖 C++17 硬实时引擎（与 PyTorch 误差 &lt;6×10<sup>−7</sup>，C++ <i>Z</i><sub>2</sub> 误差严格 0.0）中：轻量 363K Π-MLP 单核策略仅 <strong>9.68&nbsp;µs（103.3&nbsp;kHz）</strong>、定理&nbsp;9 力矩滤器仅 <strong>0.12&nbsp;µs</strong>、完整闭环仅 <strong>16.42&nbsp;µs（60.9&nbsp;kHz</strong>，快于同核 C++17 MPPI 62.3×）；单权重 639.2K <strong>AnyClear-Unified</strong> 运动树策略在 ARM64 单核仅 <strong>173–536&nbsp;µs</strong>（FPV 173&nbsp;µs / Go2 252&nbsp;µs / 六足 320&nbsp;µs / 14-DoF 536&nbsp;µs；Linux x86-64 192–754&nbsp;µs）。",
 
     // Footnotes, Paper & Footer
     fn1: "所有可微物理训练均在单张 NVIDIA RTX 5090 GPU 上完成（1,500–1,600&nbsp;次 SHAC 截断反向传播更新 × 256&nbsp;个异构 URDF × 28&nbsp;步）。单核 CPU 延迟基于 <code>torch.set_num_threads(1)</code> 连续 500&nbsp;次前向测得。",
@@ -346,7 +346,7 @@
     cite_affil: "北京理工大学自动化学院 · 完整代码与预训练权重即将开源",
     cite_paper: "主论文（19 页 PDF）",
     cite_supp: "补充材料（10 页 PDF）",
-    cite_theory_pdf: "完整论文 PDF（31 页）",
+    cite_theory_pdf: "完整论文 PDF",
     cite_video: "观看完整补充视频 Video 1",
     bib_copy: "复制",
     footer: "AnyClear · 跨本体三维净空导航研究 · 15 款标准 URDF · 200 Hz RK4 MuJoCo",
@@ -385,7 +385,7 @@
       tag: "命题 3、定理 8 与推论 8.1–8.2 · 单权重 (G<sub>scale</sub> × S<sub>K</sub> × Z<sub>2</sub>)-等变统一运动树",
       title: "单一 639.2K 权重（体积缩小 3×）→ 未见 3 构型、5–14 DoF、4.17×10⁹× 与三重零样本全达 100.0%",
       kpis: ["纯 Z₂ = 0.0 · 三重 ≤ 2.4×10⁻⁷", "639.2K 参数（压缩 3.0×）", "五大基准汇总：99.1% (1,007/1,016)"],
-      desc: "推论&nbsp;8.2 在深度分层 (S<sub>K</sub> × G<sub>scale</sub>)-等变运动树骨干上叠加浮点零误差 Reynolds 镜像对称（Z<sub>2</sub> = 0.0）与净空雅可比敏感度加权协同投影，将两套 1.90M 模块化模型合并为<strong>单一 639,175 参数冻结权重</strong>。五大 200&nbsp;Hz MuJoCo 基准合计取得 <strong>1,007/1,016（99.1%）</strong>：Real-12 <strong>98.1%</strong>、Novel-3 <strong>100.0%</strong>、4.17×10⁹× 尺度 <strong>100.0%</strong>、5–14 DoF <strong>100.0%（160/160）</strong> 与三重零样本 <strong>100.0%（96/96）</strong>，C++17 ARM64 仅 <strong>173–536&nbsp;µs</strong> 且 Go2&nbsp;EDU 硬件栈 <strong>12/12</strong> 通过。",
+      desc: "在深度分层 (S<sub>K</sub> × G<sub>scale</sub>)-等变运动树骨干上叠加浮点零误差 Reynolds 镜像对称（Z<sub>2</sub> = 0.0）与净空雅可比敏感度加权协同投影，将两套 1.90M 模块化模型合并为<strong>单一 639,175 参数冻结权重</strong>。五大 200&nbsp;Hz MuJoCo 基准合计取得 <strong>1,007/1,016（99.1%）</strong>：Real-12 <strong>98.1%</strong>、Novel-3 <strong>100.0%</strong>、4.17×10⁹× 尺度 <strong>100.0%</strong>、5–14 DoF <strong>100.0%（160/160）</strong> 与三重零样本 <strong>100.0%（96/96）</strong>，C++17 ARM64 单核仅 <strong>173–536&nbsp;µs</strong>。",
       vidCap: '<strong>200 Hz RK4 MuJoCo 实录对比（14 自由度双臂，仅在 N<sub>q</sub> ≤ 6 上训练）：</strong>左为耦合双协同基线，左右臂被迫同向折叠并在单侧障碍发生碰撞；右为 <strong>AnyClear-Tree 零样本</strong>，独立反向驱动蓝/橙双臂（单侧选择性 2,654 倍），零碰撞穿过非对称通道。',
       vidCapAlt: '<strong>原版机械参数仿生蝙蝠 Bat Bot B2 与 2,000&nbsp;Hz 真实扑翼气动自由飞行（93.0&nbsp;g · 46.9&nbsp;cm · 172&nbsp;件多材质 CAD）：</strong>严格保留 Ramezani 等（<em>Science Robotics</em> 2017）<code>B2.xml</code> 全部真实机构参数（10&nbsp;Hz / ±27.5° 主扑翼、38–53&nbsp;mm 独立丝杠滑块、±30° 后肢及全部 6&nbsp;处闭链销钉），零人工推进器，完全由第一性原理 324&nbsp;三角面片非定常 BEMT 气动力与 56&nbsp;µm 气弹鼓胀硅胶翼膜在 −9.81&nbsp;m/s² 真实重力下自驱动完成三维 ∞ 立体过门飞行（1.00&nbsp;g 升力，212&nbsp;翼膜顶点实测净空 +6.9 至 +7.2&nbsp;cm）。40&nbsp;局 ±10% 质量与气动域随机化配对零样本评测：<strong>AnyClear 97.5%（39/40）</strong> 优于去 Π 消融 75.0%（三维爬升/俯冲侧滚门达 <strong>95.0% vs. 60.0%</strong>）与平飞基线 <strong>0.0%</strong>（滚转误差 2.5°，平均实测净空 +3.78&nbsp;cm）。',
     },
