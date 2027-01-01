@@ -77,7 +77,7 @@
     // Section 03: Grand Unification
     unif_eye: "统一物理理论",
     unif_scale_cap: '<strong>真实 1× 参照物同框对比：</strong>左为 0.1× 缩尺微型穿越机（<strong>0.72&nbsp;g · 3.6&nbsp;cm</strong>，与 1× 5&nbsp;寸机及 23.25&nbsp;mm 1&nbsp;欧元硬币同框）；右为 10× 扩尺巨型叉车（<strong>3,000&nbsp;t · 33.7&nbsp;m</strong>，与 1× 3&nbsp;吨叉车及 G1 人形同框）—— 同一组冻结权重，零样本通过率 99.4%。',
-    unif_flap_cap: '<strong>四档仿生扑翼三维 ∞ 立体回环（259&nbsp;mg → 12.45&nbsp;g → 93&nbsp;g → 421&nbsp;g · 同一组冻结权重零重训）：</strong>左栏为 <strong>259&nbsp;mg 哈佛 RoboBee X-Wing</strong>（90.0%，配 23.25&nbsp;mm 1&nbsp;欧元硬币）；中栏为 <strong>12.45&nbsp;g 普渡蜂鸟 FWMAV</strong>（92.5%，配 1&nbsp;欧元硬币）；右栏为 <strong>421&nbsp;g Bird-3 扑翼鸟</strong>（1.14&nbsp;m · 39 万面 CAD · 97.5%）；另含 <strong>93.0&nbsp;g 原版参数 Bat Bot B2 仿生蝙蝠</strong>（172 件 CAD · 2,000&nbsp;Hz 真实扑翼气动零样本 <strong>97.5%</strong> vs. 去 Π 75.0% vs. 平飞 0.0%，六自由度折叠构型 <strong>100.0%</strong>）。四档 160&nbsp;局零样本汇总通过率 <strong>95.0%</strong>，较去 Π 消融（63.1%）提升 <strong>+31.9&nbsp;pp</strong>（相对 3,000&nbsp;t 叉车跨度达 <strong>1.16×10<sup>10</sup>&nbsp;倍</strong>）。',
+    unif_flap_cap: '<strong>三套分开报告的仿生扑翼评测（表 S3）：</strong>（1）四档周期平均 URDF 阶梯（RoboBee 259&nbsp;mg、蜂鸟 12.45&nbsp;g、Bird-3 421&nbsp;g、简化 B2 93&nbsp;g）：<strong>AnyClear-Pi 152/160（95.0%）</strong>、<strong>AnyClear-Unified 154/160（96.2%</strong>：各 36/40、40/40、40/40、38/40）vs. 去 Π 101/160；（2）独立 6-DoF B2 树：<strong>Unified 40/40（100.0%）</strong>；（3）2,000&nbsp;Hz 非定常单门 BEMT（212 翼膜顶点 + 胸部中心）：<strong>Pi 39/40（97.5%）</strong>、<strong>Unified 35/40（87.5%）</strong> vs. 平飞 0/40。连续 4 门 3D&nbsp;∞ 视频为独立手工 L1 跟踪可视化演示。',
     unif_try_micro: "交互试驾 0.72 g 微型穿越机 (0.1×) ↓",
     unif_try_mega: "交互试驾 3,000 t 巨型叉车 (10×) ↓",
     unif_head: "四大物理支柱，合而为一",
@@ -190,7 +190,7 @@
     lp_bot: "← 解析多连杆 Smooth‑SAT、3D ESDF 与莫尔斯同伦梯度反传（全程零手工教师）",
     arch_fig2: "系统总架构（Fig. 2）",
     arch_fig1: "15 构型全景（Fig. 1）",
-    arch_fig10: "真实重力与扑翼图板（Fig. 6）",
+    arch_fig10: "真实重力与扑翼图板（Fig. 7）",
     arch_pdf: "矢量 PDF ↗",
 
     // Section 08: Take a closer look
@@ -230,9 +230,9 @@
     // Section 10b: Published 14-Method SOTA Benchmark
     sota_eye: "12 控制器跨范式评测（11,520 次运行）· 3 项 Phase-1 旧基线另列",
     sota_head: "直面 SUPER、SCAN、PCT、GCOPTER、iLQR、BIT*、ABS 与 Body Transformer",
-    sota_lede: '在统一 200&nbsp;Hz RK4 多连杆 MuJoCo 引擎与同源随机种子下，全面对比<strong>覆盖刚体空间规划、未知空间双轨迹安全备份、全身梯度 MPC、构型空间全局搜索、足式安全 RL 与跨本体图注意力 Transformer 的 12 种统一协议控制器</strong>。全部 11 种实测方法在宽门 12&nbsp;级楼梯上均达 <strong>100.0%</strong>；离线 <strong>C-Space BIT*</strong> 在低悬垂 S3/S4 给出 <strong>100.0%</strong> 几何上界（耗时 97.1&nbsp;ms）；<strong>SUPER</strong>（<em>Science Robotics</em> 2025）在致盲急停上达 100.0%（12 构型 52.3%）；<strong>AnyClear</strong> 则以 <strong>0.136&nbsp;ms</strong> 单核耗时全面领跑：楼梯 <strong>100.0%</strong>、12 真实构型 <strong>97.7%</strong>、未见 3 构型 <strong>100.0%</strong>、4.17×10⁹ 倍尺度 <strong>99.4%</strong>。',
-    sota_tab_stairs: "12 级楼梯门框（主场对比）",
-    sota_tab_master: "14 方法全景（15 构型 · 尺度 · 耗时）",
+    sota_lede: '在 200&nbsp;Hz RK4 多连杆 MuJoCo 中对比 <strong>12 种控制器（11,520 次运行）</strong>，并将 <strong>3 项 Phase-1 旧基线单独报告</strong>（Table&nbsp;1 与 S9；注：修复版 BoT-PPO 楼梯采用独立种子偏移与阻力范围）。所有控制器均可通过宽门 S1（<strong>100.0%</strong>）；进入需主动变形的低悬垂 S3 与耦合门 S4 后，刚体适配器归零，离线 6D <strong>C-Space BIT*</strong> 达 <strong>100.0%</strong>（97.1&nbsp;ms），在线梯度射击 70.0%，修复版 3M <strong>BoT-PPO</strong> 47.0%（12 构型 46.0%），<strong>BoT-BPTT</strong> 81.0%（56.0%），<strong>AnyClear-Unified / Pi</strong> 在给定高度楼梯均达 <strong>100.0%</strong>，12 训练构型为 <strong>98.1% / 97.7%</strong>。',
+    sota_tab_stairs: "给定高度 12 级楼梯门框",
+    sota_tab_master: "12 控制器 + 3 项旧基线总表",
     sota_tab_robots: "15 构型逐一对比矩阵",
     sota_tab_fig: "顶刊三联对比图",
     sota_fig_expand: "高清放大查看 ↗",

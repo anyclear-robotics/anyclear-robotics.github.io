@@ -778,10 +778,10 @@
   <section id="sota-bench" class="sec">
     <div class="wrap rv">
       <div class="story-head">
-        <p class="eyebrow" data-i18n="sota_eye">12-Controller Unified-Protocol Benchmark · 11,520 Paired MuJoCo Episodes</p>
+        <p class="eyebrow" data-i18n="sota_eye">12 Controllers Across 11,520 Runs · 3 Legacy Phase-1 Baselines Separate</p>
         <h2 class="hl-head" data-i18n="sota_head">SUPER, SCAN, PCT, GCOPTER, iLQR, BIT*, ABS &amp; Body Transformer.</h2>
         <p class="story-lede" data-i18n-html="sota_lede">
-          Head-to-head 200 Hz RK4 multi-link MuJoCo benchmark with paired Common Random Numbers and isolated single-thread CPU profiling across <strong>12 unified-protocol controllers spanning major robotics paradigms (plus 3 legacy fixed-descriptor baselines in Supplementary S9)</strong>. All 11 active methods ace wide 12-riser stairs (<strong>100.0%</strong>); offline <strong>C-Space BIT*</strong> confirms <strong>100.0%</strong> geometric reachability on S3/S4 overhangs at 97.1 ms; <strong>SUPER</strong> (<em>Science Robotics</em> '25) achieves 100.0% blackout safety (52.3% on 12 URDFs); and <strong>AnyClear</strong> leads every real-time benchmark at <strong>100.0%</strong> stairs, <strong>97.7%</strong> 12-URDF, <strong>100.0%</strong> novel-3, and <strong>99.4%</strong> across 4.17×10⁹× mass scale in <strong>0.136 ms</strong>.
+          Benchmark of <strong>12 controllers across 11,520 runs</strong> in 200 Hz RK4 MuJoCo, with <strong>three legacy Phase-1 baselines reported separately</strong> (Table 1 &amp; Supplementary S9; fixed BoT-PPO stairs used distinct seed offsets and drag bounds). Every tested controller clears wide S1 stairs (<strong>100.0%</strong>); once low S3 overhangs or coupled S4 crouch-pinch portals require active articulation, rigid adapters fall to 0.0%, offline 6D <strong>C-Space BIT*</strong> reaches <strong>100.0%</strong> at 97.1 ms, online gradient shooting reaches 70.0%, bug-fixed 3M <strong>BoT-PPO</strong> reaches 47.0% (46.0% Train-12), <strong>BoT-BPTT</strong> reaches 81.0% (56.0% Train-12), and <strong>AnyClear-Unified / Pi</strong> reach <strong>100.0%</strong> on prescribed-z stairs and <strong>98.1% / 97.7%</strong> on Train-12.
         </p>
       </div>
 
