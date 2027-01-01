@@ -2257,7 +2257,7 @@ dialog.film video { display: block; width: 100%; max-height: 80vh; background: #
 .sb-tk-v span { font: 500 12.5px/1.2 var(--text); color: var(--ink2); display: inline-block; margin-left: 4px; }
 .sb-tk-s { margin-top: 6px; font: 400 12.8px/1.48 var(--text); color: var(--ink2); }
 
-/* Zero-Privilege Onboard ESDF Section (#onboard-esdf on #f5f5f7 band) */
+/* Simulated 3D Range ESDF Section (#onboard-esdf on #f5f5f7 band) */
 .p1-stage {
   background: var(--page);
   border: 1px solid rgba(0, 0, 0, .06);

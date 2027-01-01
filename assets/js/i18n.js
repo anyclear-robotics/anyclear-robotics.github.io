@@ -390,10 +390,10 @@
       vidCapAlt: '<strong>原版机械参数仿生蝙蝠 Bat Bot B2 与 2,000&nbsp;Hz 真实扑翼气动自由飞行（93.0&nbsp;g · 46.9&nbsp;cm · 172&nbsp;件多材质 CAD）：</strong>严格保留 Ramezani 等（<em>Science Robotics</em> 2017）<code>B2.xml</code> 全部真实机构参数（10&nbsp;Hz / ±27.5° 主扑翼、38–53&nbsp;mm 独立丝杠滑块、±30° 后肢及全部 6&nbsp;处闭链销钉），零人工推进器，完全由第一性原理 324&nbsp;三角面片非定常 BEMT 气动力与 56&nbsp;µm 气弹鼓胀硅胶翼膜在 −9.81&nbsp;m/s² 真实重力下自驱动完成三维 ∞ 立体过门飞行（1.00&nbsp;g 升力，212&nbsp;翼膜顶点实测净空 +6.9 至 +7.2&nbsp;cm）。40&nbsp;局 ±10% 质量与气动域随机化配对零样本评测：<strong>AnyClear 97.5%（39/40）</strong> 优于去 Π 消融 75.0%（三维爬升/俯冲侧滚门达 <strong>95.0% vs. 60.0%</strong>）与平飞基线 <strong>0.0%</strong>（滚转误差 2.5°，平均实测净空 +3.78&nbsp;cm）。',
     },
     p3: {
-      tag: "定理 6 与定理 7 · 非凸 3D ESDF 对偶与莫尔斯同伦鞍点逃逸",
-      title: "100.0% 保守 3D ESDF 净空对偶 + 莫尔斯临界增益 λ<sub>crit</sub> 解析相变律",
-      kpis: ["ESDF 保守性：100.0%", "非凸复杂场景：4/4 安全", "精确 λ<sub>crit</sub> 相变解析律"],
-      desc: "在三线性 3D&nbsp;ESDF 体素场上进行外接包围球 Softmin 查询，将 Smooth-SAT 无缝推广至弯曲拱洞、非对称 L&nbsp;型隧洞、钟乳溶洞与含噪激光点云废墟（4/4&nbsp;零碰撞，3.8×10⁻⁹&nbsp;尺度等变误差）。定理&nbsp;7 进一步给出保证逃离势场鞍点且在 λ→0 时零偏收敛的莫尔斯临界增益&nbsp;λ<sub>crit</sub> 闭式解析解。",
+      tag: "定理 6 与定理 7 · 外接球 3D ESDF 下界与一维莫尔斯势垒条件",
+      title: "外接球 3D ESDF 双侧误差界 + 一维莫尔斯临界增益 λ<sub>crit</sub>",
+      kpis: ["0 ≤ <i>d</i> − <i>d̃</i> ≤ <i>r</i><sub>max</sub> + ln(<i>N</i>)/<i>κ</i>", "非凸场景静态优化：4/4", "10× 尺度等变误差 3.81×10⁻⁹"],
+      desc: "将各连杆 OBB 划分子盒并以子盒半对角线构造零覆盖缺口外接球（κ = κ̄/S<sub>L</sub>），在精确 1-Lipschitz 3D&nbsp;ESDF 上建立标量净空双侧误差界，推广至拱洞、L&nbsp;型隧洞、钟乳溶洞与体素废墟（静态优化 4/4；基于带噪模拟三维测距构建 ESDF 达 159/160 Pi 与 80/80 Unified；10× 尺度等变误差 3.81×10⁻⁹）。定理&nbsp;7 给出连接线段上消除一维势垒的方向导数阈值&nbsp;λ<sub>crit</sub>。",
     },
     p4: {
       tag: "定理 9 与推论 9.1–9.3 · 统一真实重力 Froude 不变力矩安全滤器",
