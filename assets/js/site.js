@@ -28,7 +28,7 @@
 
   const PRETTY = {
     scout_mini: "AgileX Scout Mini",
-    go2: "Unitree Go2 EDU",
+    go2: "Unitree Go2",
     go2w: "Unitree Go2W",
     tron1: "LimX TRON 1",
     g1: "Unitree G1 Humanoid",
@@ -329,7 +329,7 @@
     { key: "hexapod_6leg", dom: "novel",  novel: true,  label: "Hexapod 6-Leg ★",      title: "6-Legged Industrial Hexapod (9 Links) ★",          desc: "Unseen zero-shot URDF · 3-tier 12-riser oak stairs (0.70 m) + 8-gate pavilion · climbs with zero-slip tripod IK, crouch-splays under crest low gates, and un-splays for narrow pinches (100.0%)." },
     { key: "snake_3seg",   dom: "novel",  novel: true,  label: "Snake 3-Seg ★",        title: "3-Segment Articulated Tracked Snake ★",            desc: "Unseen zero-shot URDF · 360° 6-gate thin-panel circuit · retracts lateral sensor pods flush along flanks through narrow structural slits (100.0%)." },
     { key: "scout_mini",   dom: "ground", novel: false, label: "AgileX Scout Mini",    title: "AgileX Scout Mini (4-Wheel UGV · 23 kg)",          desc: "360° 6-gate thin-panel circuit · precision centerline tracking and speed modulation through consecutive narrow pinches and low gates (100.0%)." },
-    { key: "go2",          dom: "ground", novel: false, label: "Unitree Go2 EDU",      title: "Unitree Go2 EDU (12-DoF Quadruped · 15.2 kg)",     desc: "3-tier 12-riser oak stairs (1.26 m) + 8-gate pavilion · zero-slip diagonal trot stair ascent, mid-flight low-gate crouch-splay, mezzanine & 12.5° ramp descent (100.0%)." },
+    { key: "go2",          dom: "ground", novel: false, label: "Unitree Go2",      title: "Unitree Go2 (12-DoF Quadruped · 15.2 kg)",     desc: "3-tier 12-riser oak stairs (1.26 m) + 8-gate pavilion · zero-slip diagonal trot stair ascent, mid-flight low-gate crouch-splay, mezzanine & 12.5° ramp descent (100.0%)." },
     { key: "go2w",         dom: "ground", novel: false, label: "Unitree Go2W",         title: "Unitree Go2W (16-DoF Wheel-Legged · 18.0 kg)",     desc: "3-tier 12-riser oak stairs (1.26 m) + 8-gate pavilion · hybrid wheeled stair-stepping seamlessly transitioning to active-leveling 4-wheel rolling down the warm-oak ramp." },
     { key: "tron1",        dom: "ground", novel: false, label: "LimX TRON 1",          title: "LimX TRON 1 (Wheel-Biped · 20.5 kg)",              desc: "3-tier 12-riser oak stairs (1.26 m) + 8-gate pavilion · alternating wheel-biped stair climbing, active-suspension rolling across skybridge/mezzanine & deep low-gate crouch (100.0%)." },
     { key: "g1",           dom: "ground", novel: false, label: "Unitree G1 Humanoid",  title: "Unitree G1 Humanoid (29-DoF · 35.0 kg)",           desc: "3-tier 12-riser oak stairs (1.74 m) + 8-gate pavilion · zero-slip 6-DoF bipedal stair ascent, emergent 45° waist-bow ducking across the skybridge crest & 13.5° ramp stride." },
@@ -826,7 +826,7 @@
     }
 
     function renderEmergence() {
-      if (titleEl) titleEl.textContent = isZh() ? I18N.ZH_UI.scale_em_t : "100% teacher-free emergence across 1,500–1,600 BPTT updates";
+      if (titleEl) titleEl.textContent = isZh() ? I18N.ZH_UI.scale_em_t : "Teacher-free emergence across 1,500–1,600 BPTT updates";
       if (subEl) subEl.textContent = isZh() ? I18N.ZH_UI.scale_em_s : "256 heterogeneous URDFs × 28 steps per update · Morse homotopy annealed strictly to wₕ = 0 (zero teacher bias)";
       const W = 960, H = 365, padL = 62, padR = 26, padT = 24, padB = 46;
       const pw = W - padL - padR, ph = H - padT - padB;
@@ -3294,7 +3294,7 @@
         vidAlt: "assets/media/batbot_b2_asymmetric.mp4?v=98",
         posterAlt: "assets/media/batbot_b2_asymmetric.webp?v=98",
         vidCap: "<strong>Live 200 Hz RK4 MuJoCo comparison (unseen 14-DoF dual-arm, trained strictly on N<sub>q</sub> ≤ 6):</strong> Left (Coupled-Sym) locks both arms symmetrically and collides; Right (<strong>AnyClear-Tree Zero-Shot</strong>) drives left (blue) and right (amber) arms independently with 2,654× unilateral selectivity for 100.0% collision-free passage.",
-        vidCapAlt: "<strong>Exact-parameter Bat Bot B2 with real 2,000 Hz flapping-wing aerodynamics (93.0 g · 46.9 cm · 172 multi-material CAD meshes):</strong> Strictly preserves all <em>Science Robotics</em> (2017) <code>B2.xml</code> mechanics (10 Hz / ±27.5° flapping, 38–53 mm independent leadscrews, ±30° hindlimbs, all 6 closed-chain pins) with zero artificial thrusters — driven solely by first-principles 324-triangle unsteady BEMT aerodynamics &amp; 56 µm billowing silicone membranes under −9.81 m/s² gravity (1.00 g self-powered 3D ∞ loop, +6.9 to +7.2 cm exact 212-vertex clearance). Frozen zero-shot across 40 paired ±10% DR trials: <strong>97.5% (39/40)</strong> vs. 75.0% w/o Π (<strong>95.0% vs. 60.0%</strong> on 3D climb/dive banked gates) vs. <strong>0.0%</strong> level-wing rigid (2.5° roll error; +3.78 cm mean clearance).",
+        vidCapAlt: "<strong>Bat Bot B2 with simulated 2,000 Hz unsteady flapping-wing aerodynamics (93.0 g · 46.9 cm · 172 multi-material CAD meshes):</strong> Preserves the unmodified public <em>Science Robotics</em> (2017) <code>B2.xml</code> linkage (10 Hz / ±27.5° flapping, 38–53 mm independent leadscrews, ±30° hindlimbs, all 6 closed-chain pins) with zero artificial thrusters — driven solely by a 324-triangle unsteady BEMT solver &amp; 56 µm billowing silicone membranes under −9.81 m/s² gravity (1.00 g self-powered 3D ∞ loop, +6.9 to +7.2 cm exact 212-vertex clearance). Frozen zero-shot across 40 paired ±10% DR trials: <strong>97.5% (39/40, AnyClear-Pi; 87.5% Unified)</strong> vs. 75.0% w/o Π (<strong>95.0% vs. 60.0%</strong> on 3D climb/dive banked gates) vs. <strong>0.0%</strong> level-wing rigid (exact paired McNemar p = 3.64×10⁻¹²; 2.5° roll error).",
         showScaleBtns: false,
       },
       p3: {
@@ -3458,12 +3458,12 @@
       {
         en: "Suite B · 3 Unseen Novel URDFs ★ (120 eps)",
         zh: "Suite B · 3 款未见新拓扑 ★（120 局）",
-        modEn: "100.0% (Pi) / 93.8% (Tree)",
-        modZh: "100.0%（Pi）/ 93.8%（Tree）",
+        modEn: "100.0% (Pi) / 89.6% (Tree 3-nov.; 93.8% 5-URDF)",
+        modZh: "100.0%（Pi）/ 89.6%（Tree 3新；93.8% 5-URDF）",
         uniEn: "<span class=\"tag-100\">100.0%</span> (120/120 · 0% col.)",
         uniZh: "<span class=\"tag-100\">100.0%</span>（120/120 · 0% 碰撞）",
-        delEn: "<strong>+6.2 pp</strong> vs. Stage-2 Tree",
-        delZh: "较 Stage-2 Tree <strong>+6.2 pp</strong>",
+        delEn: "<strong>+10.4 pp</strong> vs. Tree Novel-3",
+        delZh: "较 Tree 新构型 <strong>+10.4 pp</strong>",
       },
       {
         en: "Suite C · 4.17×10⁹× Extreme Scale (160 eps)",
@@ -3532,8 +3532,8 @@
         modZh: "92.1%（5 cm/180 ms: 86.5%）",
         uniEn: "<strong style=\"color:#0071e3\">96.7%</strong> (<strong>94.0%</strong> @ 5 cm / 180 ms)",
         uniZh: "<strong style=\"color:#0071e3\">96.7%</strong>（5 cm/180 ms: <strong>94.0%</strong>）",
-        delEn: "<strong>+4.6 pp</strong> (p = 3.9×10⁻¹⁹)",
-        delZh: "<strong>+4.6 pp</strong>（p = 3.9×10⁻¹⁹）",
+        delEn: "<strong>+4.6 pp</strong> (3,866/4,000 vs. 3,683/4,000)",
+        delZh: "<strong>+4.6 pp</strong>（3,866/4,000 vs. 3,683/4,000）",
       },
       {
         en: "Real-Gravity (−9.81 m/s²) Wrench-CBF · 7-Robot / Froude",
@@ -4043,8 +4043,8 @@
           </div>
           <div class="sb-s2-note">
             ${zh
-              ? "<strong>跨范式鲁棒对照：</strong>单权重 <strong>AnyClear-Unified（639K）</strong> 在全部 4,000 局汇总达 <strong>96.7%</strong>（较 363K Π-MLP 92.1% 提升 <strong>+4.6 pp，p = 3.9×10⁻¹⁹</strong>）；即便在 <strong>5.0 cm 强噪 + 8% 丢点 + 3% 离群 + 180 ms 延迟</strong> 的极端工况仍稳守 <strong>94.0%</strong>（363K 为 86.5%，全面碾压所有特权基线 BoT-BPTT 56.0% 与 SUPER 52.3%）。"
-              : "<strong>Cross-paradigm robustness reference:</strong> Unified <strong>AnyClear-Unified (639K)</strong> achieves <strong>96.7%</strong> pooled across all 4,000 episodes (<strong>+4.6 pp vs. 363K Π-MLP 92.1%, p = 3.9×10⁻¹⁹</strong>), holding <strong>94.0%</strong> even at <strong>σ = 5.0 cm + 8% dropout + 3% outliers + 180 ms delay</strong> (vs. 86.5% 363K Π-MLP, and far above privileged BoT-BPTT 56.0% &amp; SUPER 52.3%)."}
+              ? "<strong>跨范式鲁棒对照：</strong>单权重 <strong>AnyClear-Unified（639K）</strong> 在全部 4,000 局汇总达 <strong>96.7%（3,866/4,000）</strong>（较 363K Π-MLP 92.1% / 3,683/4,000 提升 <strong>+4.6 pp</strong>）；即便在 <strong>5.0 cm 强噪 + 8% 丢点 + 3% 离群 + 180 ms 延迟</strong> 的极端工况仍稳守 <strong>94.0%</strong>（363K 为 86.5%，大幅领先特权基线 BoT-BPTT 56.0% 与 SUPER 52.3%）。"
+              : "<strong>Cross-paradigm robustness reference:</strong> Unified <strong>AnyClear-Unified (639K)</strong> achieves <strong>96.7% (3,866/4,000)</strong> pooled across all 4,000 episodes (<strong>+4.6 pp vs. 363K Π-MLP 92.1%, 3,683/4,000</strong>), holding <strong>94.0%</strong> even at <strong>σ = 5.0 cm + 8% dropout + 3% outliers + 180 ms delay</strong> (vs. 86.5% 363K Π-MLP, and far above privileged BoT-BPTT 56.0% &amp; SUPER 52.3%)."}
           </div>`;
         const matTog = document.getElementById("p1MatToggle");
         if (matTog) {

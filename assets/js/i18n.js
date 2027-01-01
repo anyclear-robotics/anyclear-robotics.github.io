@@ -247,12 +247,12 @@
     sota_tk3_s: "单权重统一模型在未见 3 构型与 4.17×10⁹ 倍尺度双达 100.0%（Pi 98.8%），较无 Π 的 BoT-BPTT（45.6%）领先 +54.4 pp。",
     sota_tk4_k: "同核同编译器 C++17 实时引擎",
     sota_tk4_v: '9.7 µs / 252 µs <span>（363K / 639K 统一）</span>',
-    sota_tk4_s: "363K 零堆分配 C++17（9.7 µs / 16.4 µs 全链路）快于同核 C++17 MPPI 62.3×；639K 统一模型 ARM64 单核仅 173–536 µs（Go2 252 µs，3.97 kHz）。",
+    sota_tk4_s: "363K 零堆分配 C++17（9.7 µs 策略 / 16.4 µs 全链路）较同核 C++17 MPPI 策略快 62.3×（全链路汇总快 36.7×）；639K 统一模型 ARM64 单核 173–536 µs（Go2 252 µs）。",
 
     // Section 10c: Sensor-Agnostic Onboard 3D Sensing -> Online 3D ESDF
-    p1_eye: "传感器模态无关机载三维感知 · 5,760 局成对 MuJoCo 实测",
+    p1_eye: "传感器模态无关仿真机载三维感知 · 成对 MuJoCo 实测",
     p1_head: '<span class="nw">零特权几何，</span><span class="nw">任意机载三维感知&nbsp;→&nbsp;实时三维&nbsp;ESDF</span>',
-    p1_lede: '彻底移除 <strong>100% 冻结权重 AnyClear（零重训）</strong>的全部特权障碍物 OBB、门框尺寸、倾角与致盲标志。控制律完全解耦于具体传感器硬件——空中轻量化平台接入<strong>双目 RGB&#8209;D 深度相机</strong>、陆地/足式平台接入<strong>固态 LiDAR / RGB&#8209;D</strong>、水下平台接入<strong>成像声呐</strong>——任意带噪机载三维测距流（116°×84° 视场、<strong>σ = 1.5&nbsp;cm</strong>、3% 丢点、1% 椒盐离群点、<strong>60&nbsp;ms 延迟</strong>）统一融合为局部在线三维 ESDF、无特权 YZ&#8209;PCA 门洞检测与定理&nbsp;6 保守球包络查询。结合 <strong>2.72&nbsp;ms 纯 NumPy 解析梯度拉回</strong>，<strong>AnyClear-Unified（639K）</strong>将零特权 12 构型由 83.5% 跃升至 <strong>90.4%（+6.9&nbsp;pp；WAM-V 37.5%→95.0%）</strong>、未见 3 构型升至 <strong>98.3%</strong>、12 级楼梯 S1–S4 升至 <strong>100.0%（200/200）</strong>、4 类非凸环境升至 <strong>100.0%（80/80）</strong>、未见 7/14&nbsp;自由度达 <strong>100.0%（32/32）</strong>，4,000 局噪声×延迟压力矩阵更由 92.1% 跃升至 <strong>96.7%（+4.6&nbsp;pp，p = 3.9×10⁻¹⁹；5&nbsp;cm + 180&nbsp;ms 稳守 94.0%）</strong>。',
+    p1_lede: '彻底移除 <strong>冻结权重 AnyClear（零重训）</strong>的全部特权障碍物 OBB、门框尺寸、倾角与致盲标志。控制律解耦于具体传感器硬件——可对接空中<strong>双目 RGB&#8209;D 深度相机</strong>、陆地/足式<strong>固态 LiDAR / RGB&#8209;D</strong> 或水下<strong>成像声呐</strong>——仿真带噪三维测距流（116°×84° 视场、<strong>σ = 1.5&nbsp;cm</strong>、3% 丢点、1% 椒盐离群点、<strong>60&nbsp;ms 延迟</strong>）异步融合为局部在线三维 ESDF（20.4&nbsp;ms 中位建图）、无特权 YZ&#8209;PCA 门洞检测与定理&nbsp;6 保守球包络查询。结合 <strong>2.72&nbsp;ms 纯 NumPy 解析梯度拉回</strong>，<strong>AnyClear-Unified（639K）</strong>将零特权 12 构型由 83.5%（401/480）提升至 <strong>90.4%（217/240，+6.9&nbsp;pp；WAM-V 37.5%→95.0%）</strong>、未见 3 构型升至 <strong>98.3%（59/60）</strong>、12 级楼梯 S1–S4 升至 <strong>100.0%（200/200）</strong>、4 类非凸环境升至 <strong>100.0%（80/80）</strong>、未见 7/14&nbsp;自由度达 <strong>100.0%（32/32）</strong>，4,000 局噪声×延迟压力矩阵由 92.1%（3,683/4,000）提升至 <strong>96.7%（3,866/4,000，+4.6&nbsp;pp；5&nbsp;cm + 180&nbsp;ms 达 94.0%）</strong>。',
     p1_tab_vid: "机载闭环实况演示",
     p1_tab_mat: "噪声 × 延迟 20 格压力矩阵（4,000 局）",
     p1_tab_fig: "顶刊三联实测图",
@@ -267,7 +267,7 @@
     p1_tk3_s: "统一模型在抛物拱门、L 型隧道、点云废墟与钟乳溶洞全部达到 100.0%（80/80，Pi 99.4%），全在线带噪射线步进建图与定理 6 保守包络。",
     p1_tk4_k: "噪声 × 延迟压力矩阵（4,000 局）",
     p1_tk4_v: '96.7% <span>统一模型（5 cm / 180 ms 达 94.0%）</span>',
-    p1_tk4_s: "统一模型 4,000 局汇总较 363K Pi（92.1%）提升 +4.6 pp（p = 3.9×10⁻¹⁹），3.5–5 cm 强噪区暴涨 +7.5 至 +12.5 pp（极端工况 94.0% vs. 86.5%）。",
+    p1_tk4_s: "统一模型 4,000 局汇总较 363K Pi（3,683/4,000，92.1%）提升 +4.6 pp（3,866/4,000），3.5–5 cm 强噪区提升 +7.5 至 +12.5 pp（极端工况 94.0% vs. 86.5%）。",
 
     // Section 10: Why it works
     why_head: "为何行之有效",
@@ -323,18 +323,18 @@
 
     // Section 12: FAQ
     faq_head: "常见问题",
-    faq_q1: 'AnyClear 是否真正做到 100% 无教师监督？ <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 9l6 6 6-6"/></svg>',
+    faq_q1: 'AnyClear 是否真正做到无教师监督？ <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 9l6 6 6-6"/></svg>',
     faq_a1: "<strong>完全是的。</strong>AnyClear 全程不包含任何手工编写的速度、转向、绕行、蟹行加速、预备形变或致盲急停示范教师。自编码器&nbsp;Φ<sub>ω</sub> 与策略网络&nbsp;π<sub>θ</sub> 均从随机权重出发，仅靠反向传播四项普适物理势场（目标推进、通道居中、多连杆 LogSumExp Smooth-SAT / 3D&nbsp;ESDF 净空与定理&nbsp;4 致盲动能）端到端涌现。即便静态几何莫尔斯同伦项在训练最后 8%&nbsp;也严格退火至 <i>w<sub>h</sub></i>&nbsp;=&nbsp;0；从第一步即置 <i>w<sub>h</sub></i>&nbsp;≡&nbsp;0 的消融实验同样在 12&nbsp;款真实 URDF 上达到 <strong>84.8%</strong>，在 3&nbsp;款未见新构型上达到 <strong>100.0%</strong>。",
     faq_q2: '无需手工形态槽位，AnyClear 如何读懂任意未见 URDF？ <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 9l6 6 6-6"/></svg>',
     faq_a2: "启动瞬间（仅 0.078&nbsp;ms），系统将标准 ROS XML 中的 <code>&lt;link&gt;</code> 与 <code>&lt;joint&gt;</code> 拓扑树解析为父子层级，在 14&nbsp;组构型无关的规范姿态下执行精确递归正运动学，并将经 Buckingham-Π 尺度归一化后的三维包络曲线与无量纲惯量/阻力标量送入 Φ<sub>ω</sub>&nbsp;→&nbsp;<i>z</i><sub>auto</sub>&nbsp;∈&nbsp;ℝ<sup>32</sup>。下蹲外展、圆弧外鼓、桅杆折叠与膝部后突等复杂物理特性均由 URDF 几何自身直接浮现。",
     faq_q3: '3 吨叉车、六足和蛇形履带在训练中真的从未见过吗？ <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 9l6 6 6-6"/></svg>',
     faq_a3: "<strong>100%&nbsp;未见过。</strong>它们的 <code>.urdf</code> 文件从未出现在训练集。训练阶段仅使用 12&nbsp;款真实 URDF（0.72&nbsp;kg 至 310&nbsp;kg）以及一个 7&nbsp;原型程序化合成运动树生成器，使 Φ<sub>ω</sub> 真正学会连续的铰接运动学表征，而非死记 12&nbsp;个模板。部署时冻结全部权重，在三款全新拓扑上实现 <strong>100.0%（120/120&nbsp;MuJoCo 回合，0.0%&nbsp;碰撞）</strong>。",
     faq_q4: 'AnyClear 如何处理真实 −9.81 m/s² 重力、倾覆与 Fossen 附加质量？ <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 9l6 6 6-6"/></svg>',
-    faq_a4: "定理&nbsp;9 将陆地二维 ZMP 与库仑摩擦倾覆锥（实时耦合递归正运动学质心高度）、空中刀锋侧飞弹道预抬升以及水面六自由度 Fossen 各向异性附加质量（γ<sub>A</sub>&nbsp;=&nbsp;2.2）蒙克失稳力矩抵消，统一纳入同一 Froude 不变控制障碍泛函 <i>H</i><sub>uni</sub>(<i>s</i>,&nbsp;<i>u</i>)&nbsp;≥&nbsp;0。C++17 单核仅需 <strong>0.12&nbsp;µs（8.18&nbsp;MHz；Python 版 0.137&nbsp;ms）</strong>，即将地面倾覆率从 100.0%&nbsp;降至 <strong>0.0%</strong>，三介质真实重力生存率由 45.7%&nbsp;提升至 <strong>90.7%</strong>（+45.0&nbsp;pp），跨 4.17×10<sup>9</sup>&nbsp;倍 Froude 尺度生存率由 11.1%&nbsp;跃升至 <strong>97.2%</strong>（+86.1&nbsp;pp）。",
+    faq_a4: "定理&nbsp;9 将陆地二维 ZMP 与库仑摩擦倾覆锥（实时耦合递归正运动学质心高度）、空中刀锋侧飞弹道预抬升以及水面六自由度 Fossen 各向异性附加质量（γ<sub>A</sub>&nbsp;=&nbsp;2.2）蒙克失稳力矩抵消，统一纳入同一 Froude 不变三域解析闭式力矩滤器（<i>H</i><sub>uni</sub>）。独立滤器 C++17 单核仅需 <strong>0.12&nbsp;µs（Python 版 0.137&nbsp;ms）</strong>，将地面倾覆率从 100.0%&nbsp;降至 <strong>0.0%</strong>，三介质真实重力生存率由 45.7%&nbsp;提升至 <strong>90.7%</strong>（+45.0&nbsp;pp；WAM-V 受扫掠宽度约束降 15.0&nbsp;pp），跨 4.17×10<sup>9</sup>&nbsp;倍 Froude 尺度生存率由 11.1%&nbsp;提升至 <strong>97.2%</strong>（+86.1&nbsp;pp）。",
     faq_q5: '<span>能否用单一冻结策略同时通控 15 款跨域平台与任意 <i>N</i><sub>q</sub> 自由度机器人？</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 9l6 6 6-6"/></svg>',
     faq_a5: "<strong>完全可以。</strong>命题&nbsp;3 证明双协同压缩在非对称单侧障碍下 0/4 失效；推论&nbsp;8.2 进一步将两套模块化权重（1.90M）合并为<strong>单一 639,175 参数 AnyClear-Unified 模型（压缩 3.0×）</strong>，兼具严格 (<i>G</i><sub>scale</sub> × <i>S<sub>K</sub></i> × <i>Z</i><sub>2</sub>) 群等变（纯 <i>Z</i><sub>2</sub> 误差严格 0.0，三重漂移 ≤ 2.38×10<sup>−7</sup>）与净空雅可比敏感度加权协同投影。在五大 200&nbsp;Hz MuJoCo 基准合计取得 <strong>1,007/1,016（99.1%）</strong>：Real-12 <strong>98.1%</strong>、未见 3 构型 <strong>100.0%</strong>、4.17×10<sup>9</sup> 倍尺度 <strong>100.0%</strong>、未见 5–14 自由度 <strong>100.0%</strong>、三重零样本 <strong>100.0%</strong>；并在纯 NumPy 机载 3D&nbsp;ESDF 下取得 <strong>90.4% / 98.3% / 100.0% / 100.0%</strong>。",
     faq_q6: '部署到实体机器人机载 CPU 上的推理速度有多快？ <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 9l6 6 6-6"/></svg>',
-    faq_a6: "在零依赖 C++17 硬实时引擎（与 PyTorch 误差 &lt;6×10<sup>−7</sup>，C++ <i>Z</i><sub>2</sub> 误差严格 0.0）中：轻量 363K Π-MLP 单核策略仅 <strong>9.68&nbsp;µs（103.3&nbsp;kHz）</strong>、定理&nbsp;9 力矩滤器仅 <strong>0.12&nbsp;µs</strong>、完整闭环仅 <strong>16.42&nbsp;µs（60.9&nbsp;kHz</strong>，快于同核 C++17 MPPI 62.3×）；单权重 639.2K <strong>AnyClear-Unified</strong> 运动树策略在 ARM64 单核仅 <strong>173–536&nbsp;µs</strong>（FPV 173&nbsp;µs / Go2 252&nbsp;µs / 六足 320&nbsp;µs / 14-DoF 536&nbsp;µs；Linux x86-64 192–754&nbsp;µs）。",
+    faq_a6: "在零依赖 C++17 硬实时引擎（与 PyTorch 误差 &lt;6×10<sup>−7</sup>，C++ <i>Z</i><sub>2</sub> 误差严格 0.0）中：轻量 363K Π-MLP 单核策略仅 <strong>9.68&nbsp;µs</strong>、独立定理&nbsp;9 力矩滤器仅 <strong>0.12&nbsp;µs</strong>、完整特权闭环仅 <strong>16.42&nbsp;µs</strong>（x86-64 较同核 C++17 MPPI 策略快 62.3×、全链路汇总快 36.7×）；单权重 639.2K <strong>AnyClear-Unified</strong> 运动树策略在 ARM64 单核仅 <strong>173–536&nbsp;µs</strong>（FPV 173&nbsp;µs / Go2 252&nbsp;µs / 六足 320&nbsp;µs / 14-DoF 536&nbsp;µs）。",
 
     // Footnotes, Paper & Footer
     fn1: "所有可微物理训练均在单张 NVIDIA RTX 5090 GPU 上完成（1,500–1,600&nbsp;次 SHAC 截断反向传播更新 × 256&nbsp;个异构 URDF × 28&nbsp;步）。单核 CPU 延迟基于 <code>torch.set_num_threads(1)</code> 连续 500&nbsp;次前向测得。",
@@ -359,7 +359,7 @@
     hexapod_6leg: { label: "六足机器人 ★",       title: "九连杆工业六足机器人 ★",                    desc: "未见零样本 URDF · 三级高差 12 级橡木阶梯（0.70 m）+ 8 门长程回环 · 零打滑三角步态登梯，桥顶下蹲钻门后即刻起身穿窄口（100.0%）。" },
     snake_3seg:   { label: "三节蛇形车 ★",       title: "三节铰接履带蛇形机器人 ★",                  desc: "未见零样本 URDF · 360° 六门薄板回环 · 通过狭缝前将两侧传感器舱贴身收折（100.0%）。" },
     scout_mini:   { label: "AgileX Scout Mini",  title: "AgileX Scout Mini（四轮差速 · 23 kg）",     desc: "360° 六门薄板回环 · 连续窄口与低门下的高精度中心线跟踪与自适应调速（100.0%）。" },
-    go2:          { label: "Unitree Go2 EDU",    title: "宇树 Go2 EDU（12 自由度四足 · 15.2 kg）",   desc: "三级高差 12 级橡木阶梯（1.26 m）+ 8 门建筑回环 · 零打滑对角小跑登梯、梯中矮门下蹲外展，顺畅跨越夹层与 12.5° 橡木斜坡（100.0%）。" },
+    go2:          { label: "Unitree Go2",    title: "宇树 Go2（12 自由度四足 · 15.2 kg）",   desc: "三级高差 12 级橡木阶梯（1.26 m）+ 8 门建筑回环 · 零打滑对角小跑登梯、梯中矮门下蹲外展，顺畅跨越夹层与 12.5° 橡木斜坡（100.0%）。" },
     go2w:         { label: "Unitree Go2W",       title: "宇树 Go2W（16 自由度轮足 · 18.0 kg）",      desc: "三级高差 12 级橡木阶梯（1.26 m）+ 8 门建筑回环 · 梯级段轮足交替踏步、桥面与橡木斜坡无缝切换四轮主动调平滚行。" },
     tron1:        { label: "LimX TRON 1",        title: "逐际动力 TRON 1（双轮足 · 20.5 kg）",       desc: "三级高差 12 级橡木阶梯（1.26 m）+ 8 门建筑回环 · 双轮足交替踏步攀登 12 级阶梯，并于高架桥与夹层矮门无缝深度屈膝滑行（100.0%）。" },
     g1:           { label: "宇树 G1 人形",       title: "宇树 G1 人形机器人（29 自由度 · 35.0 kg）", desc: "三级高差 12 级橡木阶梯（1.74 m）+ 8 门建筑回环 · 零打滑 6 自由度双足登梯，于 1.74 m 桥顶涌现 45° 弯腰低头步态并稳健走下 13.5° 长坡。" },
@@ -494,7 +494,7 @@
     stat_clear: "安全通过",
     stat_halt: "临界急停",
     stat_col: "发生碰撞",
-    t1_mean_real: "12 款真实 URDF 均值（100% 无教师）",
+    t1_mean_real: "12 款真实 URDF 均值（无教师）",
     t1_mean_novel: "3 款未见新构型严格零样本均值",
     t1_zs: "零样本",
   };
