@@ -204,14 +204,14 @@
       cap: "<strong>Fig. 2 · Unified AnyClear architecture &amp; teacher-free differentiable training.</strong> (a) Boot-time URDF Auto-Encoder Φ<sub>ω</sub> (0.078 ms), single 639.2K unified policy π<sub>θ</sub> (4-layer FiLM + 2-layer Tree-GNN + 4-head attn + exact Reynolds <i>Z</i><sub>2</sub> symmetrization ½(<i>f</i>+<i>Sf</i>∘<i>R</i>) with 0.0 error + Jacobian projection <i>w</i><sub>k</sub>; 252 µs Go2 / 173–536 µs ARM64 C++17; compact 363K Π-MLP fast path 10.4 µs), and Froude-invariant real-gravity Wrench-CBF (0.14 µs C++17) before 200 Hz RK4 closed-loop execution. (b) Analytic BPTT across 256 heterogeneous URDFs/batch combining 3D ESDF ↔ Smooth-SAT clearance with Morse-index homotopy saddle escape and epistemic PNR halting."
     },
     fig1: {
-      img: "assets/media/fig1_anyclear_teaser.webp?v=118",
-      pdf: "assets/media/fig1_anyclear_teaser.pdf?v=118",
+      img: "assets/media/fig1_anyclear_teaser.webp?v=119",
+      pdf: "assets/media/fig1_anyclear_teaser.pdf?v=119",
       title: "Fig. 1 · AnyClear 15-URDF Cross-Embodiment Fleet & 1.16×10¹⁰× Mass-Span Overview",
       cap: "<strong>Fig. 1 · One unified differentiable body-schema policy across 15 heterogeneous URDFs and 1.16×10<sup>10</sup>× in mass.</strong> (a) All 12 real terrestrial, aerial, surface, and subsea platforms alongside 3 completely unseen zero-shot URDFs (Hexapod 6-Leg, Snake 3-Seg, 3,000 kg Forklift; 100.0% completion, 0.0% collision) and exact allometric Buckingham-Π invariance spanning 259 mg Harvard RoboBee X-Wing and 93 g Bat Bot B2 through 3,000 t Mega-Forklift (99.4% isometric across 4.17×10<sup>9</sup>×; 95.0% 4-tier bio-flapping). (b) Chronophotographic 3-pose strobes of emergent teacher-free 200 Hz RK4 whole-body 3D clearance across all four physical media."
     },
     fig10: {
-      img: "assets/media/fig_v3_gravity_flapping_plate.webp?v=118",
-      pdf: "assets/media/fig_v3_gravity_flapping_plate.pdf?v=118",
+      img: "assets/media/fig_v3_gravity_flapping_plate.webp?v=119",
+      pdf: "assets/media/fig_v3_gravity_flapping_plate.pdf?v=119",
       title: "Fig. 6 · Three-Tier Physical Proof Plate: Real-Gravity Wrench Safety & 2,000 Hz Unsteady Flapping Flight",
       cap: "<strong>Fig. 6 · Three-tier physical proof of real-gravity wrench safety &amp; 2,000 Hz unsteady bio-inspired flapping flight.</strong> (a–d) Photorealistic ray-traced frames with paired geometry-only failure or 3D ∞ loop insets directly above aligned free-body mechanics schematics across Forklift 3t ZMP braking (42° tip → 0° halt), 5-in FPV 90° vertical-slit pre-heave (4.3× less drop), BlueBoat 120 Fossen Munk cancellation (T0 100%), and Bat Bot B2 2,000 Hz 324-tri BEMT free flight (−53° bank, +7.2 cm clearance). (e–g) Zero-shot 1,625× bio-flapping ladder (95.0% vs. 63.1% w/o Π, +31.9 pp), 40-episode ±10% DR BEMT stress test (97.5%; 95.0% vs. 60.0% on 3D climb/dive; 0.0% level-wing), and live 3D ∞ bank tracking with +6.9 to +7.2 cm exact 212-vertex gate clearance."
     }
@@ -736,7 +736,7 @@
       const legV3 = zh ? "AnyClear（Π-尺度）BPTT (97.7%)" : "AnyClear (Π-Scale) BPTT (97.7%)";
       const legV1 = zh ? "固定描述子 (92.7%)" : "20-D Fixed (92.7%)";
       const legPpo = zh ? "无模型 PPO（修复后停滞 16.1%）" : "Model-Free PPO (Fixed, 16.1%)";
-      const callTop = zh ? "+93.5 pp · 通关率领先 6 倍" : "+93.5 pp · 6× Higher Completion";
+      const callTop = zh ? "Phase-1 同构对比：92.7% vs. 16.1%（+76.6 pp）" : "Phase-1 Same-Net: 92.7% vs. 16.1% (+76.6 pp)";
       const callSub = zh ? "精确解析物理梯度对比标量强化学习" : "Exact analytical gradients vs. scalar RL";
       const xAxisLbl = zh ? "环境交互步数（百万步）· 相同 12 款多连杆物理引擎" : "Environment Interaction Steps (Millions) · Identical 12-Embodiment Multi-Link Physics";
 
@@ -959,8 +959,8 @@
       `;
       if (tip) {
         tip.innerHTML = zh
-          ? `<strong>硬实时帕累托最优点</strong><br>C++17 全链路：<strong style="color:#0071e3">17.5 µs (57 kHz)</strong><br>同核 C++17 提速：<strong style="color:#1d8348">37× MPPI · 25× iLQR</strong><br>Python 同基准：<strong>0.113 ms (198× MPPI)</strong>`
-          : `<strong>Hard-RT Pareto Optimum</strong><br>C++17 Full E2E: <strong style="color:#0071e3">17.5 µs (57 kHz)</strong><br>Same-Core C++: <strong style="color:#1d8348">37× MPPI · 25× iLQR</strong><br>Python Harness: <strong>0.113 ms (198× MPPI)</strong>`;
+          ? `<strong>固定预算 C++17 内核计时（不含 20.4 ms 建图）</strong><br>363K Pi x86-64：<strong style="color:#0071e3">10.4 µs 前向 / 17.5 µs 特权更新</strong><br>639K Unified ARM64：<strong style="color:#1d8348">252 µs (Go2) · 173–536 µs</strong>`
+          : `<strong>Fixed-Budget C++17 Kernel Timings (excl. 20.4 ms ESDF)</strong><br>363K Pi x86-64: <strong style="color:#0071e3">10.4 µs fwd / 17.5 µs priv. tick</strong><br>639K Unified ARM64: <strong style="color:#1d8348">252 µs (Go2) · 173–536 µs</strong>`;
       }
     }
 
@@ -3272,7 +3272,7 @@
         title: "100.0% Unified (99.4% Π-MLP) zero-shot across 4.17×10⁹× mass (0.72 g to 3,000 t)",
         kpis: ["10¹²× drift ≤ 2.4×10⁻⁷", "Real-12: 98.1% Unified (97.7% Pi)", "+54.4 pp vs. w/o Π"],
         desc: "Normalizing every geometric, kinematic, and Fossen hydrodynamic quantity by characteristic length S<sub>L</sub> and convective time T<sub>c</sub> = S<sub>L</sub>/v<sub>max</sub> yields exact machine-precision G<sub>scale</sub>-invariance across 12 orders of magnitude in mass—lifting extreme-scale 4.17×10⁹× survival from 45.6% (w/o Π) to <strong>99.4% (363K Π-MLP)</strong> and <strong>100.0% (160/160, 639.2K Unified policy)</strong>, and Real-12 to <strong>98.1%</strong> (WAM-V 16: 92.5%, BlueBoat: 97.5%).",
-        img: "assets/media/fig_v3_pi_invariance_scale.webp?v=118",
+        img: "assets/media/fig_v3_pi_invariance_scale.webp?v=119",
         subImg: null,
         vid: "assets/media/pi_scale_4e9_showcase.mp4?v=98",
         poster: "assets/media/pi_scale_4e9_showcase.webp?v=98",
@@ -3287,7 +3287,7 @@
         title: "One 639.2K unified policy (3× smaller) → 100.0% on Novel-3, 5–14 DoF, 4.17×10⁹× & Triple-ZS",
         kpis: ["Pure Z₂ = 0.0 · Triple ≤ 2.4×10⁻⁷", "639.2K Params (3.0× Smaller)", "5-Suite Pooled: 99.1% (1,007/1,016)"],
         desc: "Augmenting the depth-layered (S<sub>K</sub> × G<sub>scale</sub>)-equivariant kinematic-tree policy with exact Reynolds lateral mirror symmetrization (Z<sub>2</sub> error = 0.0) and Jacobian-sensitivity-weighted synergy projection unifies the modular 1.90M two-model stack into <strong>one 639,175-parameter frozen policy</strong>. Across all five 200 Hz MuJoCo suites it achieves <strong>1,007/1,016 (99.1%)</strong>: Real-12 <strong>98.1%</strong>, Novel-3 <strong>100.0%</strong>, 4.17×10⁹× Scale <strong>100.0%</strong>, 5–14 DoF <strong>100.0% (160/160)</strong>, and Triple-ZS <strong>100.0% (96/96)</strong>—and executes in <strong>173–536 µs</strong> single-threaded on ARM64 C++17.",
-        img: "assets/media/fig_v3_stage2_tree_ndof.webp?v=118",
+        img: "assets/media/fig_v3_stage2_tree_ndof.webp?v=119",
         subImg: null,
         vid: "assets/media/tree_14dof_comparison.mp4?v=98",
         poster: "assets/media/tree_14dof_comparison_poster.webp?v=98",
@@ -3302,8 +3302,8 @@
         title: "100.0% conservative 3D ESDF duality + analytical Morse λ<sub>crit</sub> phase transition",
         kpis: ["ESDF Conservatism: 100.0%", "Non-Convex Scenes: 4/4 Safe", "Exact λ<sub>crit</sub> Phase Law"],
         desc: "Inscribed-sphere softmin querying over trilinear 3D ESDF grids generalizes Smooth-SAT to curved vaulted arches, asymmetric L-tunnels, stalactite caves, and noisy LiDAR point-cloud rubble (4/4 collision-free, 3.8×10⁻⁹ G<sub>scale</sub>-equivariance). Complementarily, Theorem 7 derives the closed-form Morse critical gain λ<sub>crit</sub> guaranteeing saddle escape and zero-bias pure-physics (λ→0) convergence.",
-        img: "assets/media/fig_v3_nonconvex_esdf.webp?v=118",
-        subImg: "assets/media/fig_v3_morse_lambda_crit.webp?v=118",
+        img: "assets/media/fig_v3_nonconvex_esdf.webp?v=119",
+        subImg: "assets/media/fig_v3_morse_lambda_crit.webp?v=119",
         vid: null,
       },
       p4: {
@@ -3311,8 +3311,8 @@
         title: "Real −9.81 m/s² gravity survival jumps 45.7% → 90.7% (Froude 11.1% → 94.4%)",
         kpis: ["Froude Drift ≤ 3.5×10⁻⁸", "Ground Tip-Over: 100% → 0%", "0.14 µs C++17 (7.1 MHz)"],
         desc: "One dimensionless Froude-invariant barrier H<sub>uni</sub>(s, u) ≥ 0 couples terrestrial 2D ZMP + CoM-crouch braking, aerial 90° vertical-slit ballistic pre-heave (4.3–4.6× less drop, 100% FPV &amp; QuadX2H), and marine 6-DoF Fossen added-mass (γ<sub>A</sub> = 2.2) Munk-torque cancellation with swept-hull upstream-lead lock-transit—lifting real-gravity 3-domain survival to <strong>90.7% (+45.0 pp pooled)</strong> across land, air, and water and <strong>94.4% (35/36, +86.1 pp)</strong> across 4.17×10⁹× Froude-scaled real gravity.",
-        img: "assets/media/fig_v3_stage3_wrench_cbf.webp?v=118",
-        subImg: "assets/media/fig_v3_gravity_flapping_plate.webp?v=118",
+        img: "assets/media/fig_v3_stage3_wrench_cbf.webp?v=119",
+        subImg: "assets/media/fig_v3_gravity_flapping_plate.webp?v=119",
         vid: "assets/media/real_gravity_wrench_cbf.mp4?v=98",
         poster: "assets/media/real_gravity_wrench_cbf_poster.webp?v=98",
         vidCap: "<strong>Three-act real-gravity (−9.81 m/s²) paired comparison (frozen AnyClear without vs. with Theorem 9 Wrench-CBF):</strong> Act I Forklift 3t ZMP braking (100% → 0% tip-over); Act II 5-in FPV 90° vertical slit parabolic pre-heave (4.7× less drop); Act III BlueBoat 120 Fossen γ<sub>A</sub>=2.2 Munk cancellation &amp; upstream-lead transit (25% → 80%).",
@@ -3735,7 +3735,7 @@
 
     function openSotaFigLightbox() {
       if (!figLightbox || !figLightboxImg) return;
-      figLightboxImg.src = "assets/media/fig_sota_planners_comparison.webp?v=118";
+      figLightboxImg.src = "assets/media/fig_sota_planners_comparison.webp?v=119";
       if (figLightboxTitle) {
         figLightboxTitle.textContent = isZh()
           ? "顶刊三联对比图 · 12 控制器统一协议全范式实测（11,520 局 200 Hz MuJoCo）"
@@ -3916,7 +3916,7 @@
       } else {
         sotaStageEl.innerHTML = `
           <div class="sb-fig-box" id="sotaFigBox" title="${zh ? "点击高清放大查看" : "Click to inspect full resolution"}">
-            <img src="assets/media/fig_sota_planners_comparison.webp?v=118" alt="12-Controller Unified-Protocol Benchmark vs AnyClear" />
+            <img src="assets/media/fig_sota_planners_comparison.webp?v=119" alt="12-Controller Unified-Protocol Benchmark vs AnyClear" />
           </div>
           <p class="sb-fig-cap">
             ${zh
@@ -3969,7 +3969,7 @@
       const ttl = document.getElementById("figLightboxTitle");
       if (!dlg || !img) return;
       const zh = isZh();
-      img.src = "assets/media/fig_p1_onboard_esdf.webp?v=118";
+      img.src = "assets/media/fig_p1_onboard_esdf.webp?v=119";
       if (ttl) {
         ttl.textContent = zh
           ? "传感器模态无关零特权机载三维感知（双目 RGB-D / LiDAR / 声呐）→ 在线三维 ESDF 闭环实测（4,960（Pi）/ 4,612（统一）局 · 零重训）"
@@ -4058,7 +4058,7 @@
       } else {
         p1StageEl.innerHTML = `
           <div class="sb-fig-box" id="p1FigBox" title="${zh ? "点击高清放大查看" : "Click to inspect full resolution"}">
-            <img src="assets/media/fig_p1_onboard_esdf.webp?v=118" alt="Sensor-Agnostic Zero-Privilege Onboard 3D Sensing + Incremental 3D ESDF Evaluation" />
+            <img src="assets/media/fig_p1_onboard_esdf.webp?v=119" alt="Sensor-Agnostic Zero-Privilege Onboard 3D Sensing + Incremental 3D ESDF Evaluation" />
           </div>
           <p class="sb-fig-cap">
             ${zh

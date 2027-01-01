@@ -11,7 +11,7 @@
   <meta property="og:title" content="AnyClear — Learning to Coordinate Motion and Posture for 3D Clearance Across Robot Morphologies" />
   <meta property="og:description" content="One frozen 639K-parameter differentiable body-schema policy controlling 15+ robots across land, air, sea, 14 DoF, and 10 orders of magnitude in mass in microseconds." />
   <meta property="og:image" content="https://anyclear-robotics.github.io/assets/media/hero_montage.webp" />
-  <link rel="stylesheet" href="assets/css/site.css?v=118" />
+  <link rel="stylesheet" href="assets/css/site.css?v=119" />
 </head>
 <body>
   <div id="scrollProgress" class="scroll-progress" aria-hidden="true"></div>
@@ -44,7 +44,7 @@
       </div>
       <a class="pill out hide-sm" href="#sota-bench" data-i18n="nav_sota">Baselines</a>
       <a class="pill out hide-sm" href="#theory" data-i18n="nav_theory">Theory</a>
-      <a class="pill out hide-sm" href="assets/AnyClear_arXiv_v1.pdf?v=118" target="_blank" rel="noopener" data-i18n="nav_paper">Paper PDF</a>
+      <a class="pill out hide-sm" href="assets/AnyClear_arXiv_v1.pdf?v=119" target="_blank" rel="noopener" data-i18n="nav_paper">Paper PDF</a>
       <a class="pill solid" href="#demo" data-i18n="nav_try">Try it</a>
     </div>
   </nav>
@@ -67,9 +67,9 @@
           <div class="buy">
             <p data-i18n-html="hero_buy">
               One 639K unified policy · 100.0% across 4.17×10⁹× mass &amp; 5–14 DoF.
-              <span>98.1% Real-12 (6× vs. fixed PPO) · 10.4 µs (363K) / 252 µs (639K Unified) C++17.</span>
+              <span>97.5% Train-12 passage (98.1% pooled) vs. 46.0% BoT-PPO · C++17: 10.4 µs (Pi) / 252 µs (Unified).</span>
             </p>
-            <a class="cta" href="assets/AnyClear_arXiv_v1.pdf?v=118" target="_blank" rel="noopener" data-i18n="hero_cta">Paper PDF</a>
+            <a class="cta" href="assets/AnyClear_arXiv_v1.pdf?v=119" target="_blank" rel="noopener" data-i18n="hero_cta">Paper PDF</a>
           </div>
           <button id="heroPlayBtn" class="vbtn" aria-label="Play or pause hero montage">
             <svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor"><rect x="3" y="2.5" width="3.5" height="11" rx="1"/><rect x="9.5" y="2.5" width="3.5" height="11" rx="1"/></svg>
@@ -95,9 +95,9 @@
           <div class="hs-s" data-i18n="hs_s3">363K Pi (96 kHz · 17.5 µs E2E) · 639K Unified: 173–536 µs ARM64 (1.9–5.8 kHz)</div>
         </div>
         <div class="hs-cell">
-          <div class="hs-k" data-i18n="hs_k4">BPTT vs. 3M-Step PPO</div>
-          <div class="hs-v blue" data-i18n="hs_v4">6× Higher</div>
-          <div class="hs-s" data-i18n="hs_s4">98.1% Unified (97.7% Pi) teacher-free vs. 16.1% bug-fixed MLP-PPO (4/12 at 0%)</div>
+          <div class="hs-k" data-i18n="hs_k4">Unified vs. Fixed 3M BoT-PPO</div>
+          <div class="hs-v blue" data-i18n="hs_v4">+52.1 pp</div>
+          <div class="hs-s" data-i18n="hs_s4">98.1% Unified (97.5% T0–T2) vs. 46.0% bug-fixed BoT-PPO (legacy MLP-PPO: 16.1% vs. 92.7% BPTT)</div>
         </div>
       </div>
     </div>
@@ -288,9 +288,9 @@
           <button id="v3ExpandBtn" class="fig-action-btn" type="button" data-i18n="expand_fig">Inspect full figure ↗</button>
         </div>
         <div id="figFrame" class="fig-frame" title="Click to inspect full-resolution figure">
-          <img id="v3PillarImg" src="assets/media/fig_v3_pi_invariance_scale.webp?v=118" alt="AnyClear Pillar Verification Figure" style="width:100%;height:auto;display:block;" />
+          <img id="v3PillarImg" src="assets/media/fig_v3_pi_invariance_scale.webp?v=119" alt="AnyClear Pillar Verification Figure" style="width:100%;height:auto;display:block;" />
           <div id="v3PillarSubImgWrap" style="display:none;margin-top:16px;padding-top:16px;border-top:1px solid var(--hair);">
-            <img id="v3PillarSubImg" src="assets/media/fig_v3_morse_lambda_crit.webp?v=118" alt="Theorem 7 Morse Homotopy Phase Transition" style="width:100%;height:auto;display:block;" />
+            <img id="v3PillarSubImg" src="assets/media/fig_v3_morse_lambda_crit.webp?v=119" alt="Theorem 7 Morse Homotopy Phase Transition" style="width:100%;height:auto;display:block;" />
           </div>
         </div>
       </div>
@@ -323,8 +323,8 @@
     <div class="wrap-mid rv">
       <div class="story-head">
         <p class="eyebrow" data-i18n="sc_eye">Sample Efficiency &amp; Compute</p>
-        <h2 class="hl-head" data-i18n-html="sc_head">6× higher than fixed PPO. 198× faster than MPPI.</h2>
-        <p class="lede" data-i18n-html="sc_lede">Backpropagating exact multi-link Smooth-SAT &amp; 3D ESDF gradients solves 15 URDFs in one GPU run while PPO stalls at <strong>16.1%</strong> (bug-fixed). One pass runs in <strong>0.113 ms</strong> in Python (<strong>198×</strong> faster than same-harness MPPI) and <strong>10.4 µs (96 kHz)</strong> in zero-heap C++17 (<strong>17.5 µs</strong> full E2E—<strong>41×–61×</strong> policy / <strong>25×–36×</strong> E2E faster than same-core C++17 MPPI &amp; BIT*).<sup class="fn"><a href="#fn1">1</a></sup></p>
+        <h2 class="hl-head" data-i18n-html="sc_head">Differentiable BPTT vs. bug-fixed 3M PPO.</h2>
+        <p class="lede" data-i18n-html="sc_lede">On the identical Phase-1 269K fixed-descriptor backbone, differentiable BPTT reaches <strong>92.7%</strong> while bug-fixed 3M-step MLP-PPO reaches <strong>16.1%</strong> (4/12 morphologies at 0%); on the unified protocol, <strong>AnyClear-Unified (98.1%)</strong> leads bug-fixed 3M <strong>BoT-PPO (46.0%)</strong> by +52.1 pp. In fixed-input zero-heap C++17, compact <strong>AnyClear-Pi (363K)</strong> executes in <strong>10.4 µs</strong> (17.5 µs privileged update on x86-64) and <strong>AnyClear-Unified (639K)</strong> executes in <strong>173–536 µs</strong> on ARM64 (Go2: 252 µs), excluding 20.4 ms ESDF mapping.<sup class="fn"><a href="#fn1">1</a></sup></p>
       </div>
 
       <div class="sc-head">
@@ -345,9 +345,9 @@
       </div>
 
       <div class="eff-kpis">
-        <div><div class="kpi-lbl" data-i18n="sc_k1">BPTT vs. PPO @ 3.0M</div><div class="kpi-val blue" data-i18n="sc_v1">98.1% vs. 16.1%</div></div>
+        <div><div class="kpi-lbl" data-i18n="sc_k1">Phase-1 BPTT vs. MLP-PPO</div><div class="kpi-val blue" data-i18n="sc_v1">92.7% vs. 16.1%</div></div>
         <div><div class="kpi-lbl" data-i18n="sc_k2">PPO Collapse</div><div class="kpi-val bad" data-i18n="sc_v2">4 / 12 at 0.0%</div></div>
-        <div><div class="kpi-lbl" data-i18n="sc_k3">C++17 Policy / Full E2E</div><div class="kpi-val" data-i18n="sc_v3">10.4 µs / 17.5 µs</div></div>
+        <div><div class="kpi-lbl" data-i18n="sc_k3">C++17 Pi (x86) / Unified (Go2)</div><div class="kpi-val" data-i18n="sc_v3">10.4 µs / 252 µs</div></div>
         <div><div class="kpi-lbl" data-i18n="sc_k4">Unseen Novel URDFs</div><div class="kpi-val ok" data-i18n="sc_v4">100.0% Zero-Shot</div></div>
       </div>
     </div>
@@ -359,7 +359,7 @@
       <div class="story-head">
         <p class="eyebrow" data-i18n="mf_eye">3D Shared Latent Manifold</p>
         <h2 class="hl-head" data-i18n-html="mf_head">One 3D geometry. Organized by physics.</h2>
-        <p class="lede" data-i18n-html="mf_lede">Projecting <strong>2,993 real Layer-3 policy activations</strong> across 12 land, legged, aerial, surface, and subsea robots reveals one unified body-schema manifold: different embodiments interleave freely, while <strong>physical constraint tiers (T0–T3)</strong> carve clean geometric volumes.</p>
+        <p class="lede" data-i18n-html="mf_lede">In main Fig. 3, zero-shield <strong>AnyClear-Unified (N = 2,166)</strong> shows strong passage-vs.-blackout separation on PC1 (4-tier η² = 30.4%, of which T3 vs. rest is 28.8%), while among passage trials alone (T0–T2, N = 1,944) prototypes cluster more closely within each morphology (0/12 reversal). The interactive 3D explorer below renders the <strong>archival Phase-1 fixed-descriptor dataset (2,993 states, Supplementary S9)</strong>.</p>
       </div>
 
       <div class="mf-card">
@@ -588,12 +588,12 @@
         </div>
         <div class="arch-links">
           <button id="archExpandBtn" class="fig-action-btn" type="button" data-i18n="expand_fig">Inspect full figure ↗</button>
-          <a id="archPdfLink" href="assets/media/fig2_anyclear_v3_architecture.pdf?v=118" target="_blank" rel="noopener" class="fig-action-btn" data-i18n="arch_pdf">Vector PDF ↗</a>
+          <a id="archPdfLink" href="assets/media/fig2_anyclear_v3_architecture.pdf?v=119" target="_blank" rel="noopener" class="fig-action-btn" data-i18n="arch_pdf">Vector PDF ↗</a>
         </div>
       </div>
 
       <div id="archFigFrame" class="arch-plate" title="Click to inspect full-resolution manuscript figure">
-        <img id="archFigImg" src="assets/media/fig2_anyclear_v3_architecture.webp?v=118" alt="Unified AnyClear System Architecture (Fig. 2)" style="width:100%;height:auto;display:block;" />
+        <img id="archFigImg" src="assets/media/fig2_anyclear_v3_architecture.webp?v=119" alt="Unified AnyClear System Architecture (Fig. 2)" style="width:100%;height:auto;display:block;" />
       </div>
       <p id="archFigCap" class="arch-cap"><strong>Fig. 2 · Unified AnyClear architecture &amp; teacher-free differentiable training.</strong> (a) Boot-time URDF Auto-Encoder Φ<sub>ω</sub> (0.078 ms), single 639.2K unified policy π<sub>θ</sub> (4-layer FiLM + 2-layer Tree-GNN + 4-head attn + exact Reynolds <i>Z</i><sub>2</sub> symmetrization ½(<i>f</i>+<i>Sf</i>∘<i>R</i>) with 0.0 error + Jacobian projection <i>w</i><sub>k</sub>; 252 µs Go2 / 173–536 µs ARM64 C++17; compact 363K Π-MLP fast path 10.4 µs), and Froude-invariant real-gravity Wrench-CBF (0.14 µs C++17) before 200 Hz RK4 closed-loop execution. (b) Analytic BPTT across 256 heterogeneous URDFs/batch combining 3D ESDF ↔ Smooth-SAT clearance with Morse-index homotopy saddle escape and epistemic PNR halting.</p>
     </div>
@@ -612,7 +612,7 @@
         <div id="theoryTabs" class="fseg th-tabs" role="tablist" aria-label="Select theoretical derivation topic"></div>
         <div class="th-actions">
           <button id="theoryExpandBtn" class="fig-action-btn" type="button" data-i18n="th_expand_all">Expand all proofs</button>
-          <a class="fig-action-btn th-pdf-btn" href="assets/AnyClear_arXiv_v1.pdf?v=118" target="_blank" rel="noopener" data-i18n="th_pdf">Full Paper &amp; Proofs PDF ↗</a>
+          <a class="fig-action-btn th-pdf-btn" href="assets/AnyClear_arXiv_v1.pdf?v=119" target="_blank" rel="noopener" data-i18n="th_pdf">Full Paper &amp; Proofs PDF ↗</a>
         </div>
       </div>
 
@@ -795,7 +795,7 @@
         </div>
         <div class="sb-actions">
           <button id="sotaExpandFigBtn" class="fig-action-btn" type="button" data-i18n="sota_fig_expand">Expand Retina ↗</button>
-          <a href="assets/media/fig_sota_planners_comparison.pdf?v=118" target="_blank" rel="noopener" class="fig-action-btn" data-i18n="sota_fig_pdf">Vector PDF ↗</a>
+          <a href="assets/media/fig_sota_planners_comparison.pdf?v=119" target="_blank" rel="noopener" class="fig-action-btn" data-i18n="sota_fig_pdf">Vector PDF ↗</a>
         </div>
       </div>
 
@@ -835,7 +835,7 @@
         <p class="eyebrow" data-i18n="p1_eye">Simulated Noisy 3D Range Sensing · 4,960 (Pi) / 4,612 (Unified) ESDF Episodes</p>
         <h2 class="hl-head" data-i18n-html="p1_head">No privileged OBBs. Any onboard 3D sensor → live 3D ESDF.</h2>
         <p class="story-lede" data-i18n-html="p1_lede">
-          Every privileged obstacle OBB, gate dimension, tilt, and blackout flag is stripped from the <strong>frozen AnyClear policy (zero retraining)</strong>. Decoupled from sensor hardware—compatible with <strong>lightweight stereo RGB-D cameras</strong> on agile aerial drones, <strong>solid-state LiDAR / RGB-D</strong> on legged and ground robots, or <strong>imaging sonar</strong> subsea—noisy simulated 3D range returns (116°×84° FoV, <strong>σ = 1.5 cm</strong>, 3% dropout, 1% speckles, <strong>60 ms FIFO latency</strong>) fuse into an incremental local 3D ESDF (20.4 ms async map update) with online YZ-PCA aperture detection and Theorem 6 sphere covers. With analytical tree-ESDF pullback (2.72 ms Python), <strong>AnyClear-Unified (639K)</strong> lifts zero-privilege Real-12 from 83.5% (401/480) to <strong>90.4% (217/240, +6.9 pp; WAM-V 37.5%→95.0%)</strong>, Novel-3 to <strong>98.3% (59/60)</strong>, 12-riser stairs S1–S4 to <strong>100.0% (200/200)</strong>, 4 non-convex 3D worlds to <strong>100.0% (80/80)</strong>, unseen 7/14-DoF clutter to <strong>100.0% (32/32)</strong>, and the full 4,000-episode Noise×Latency stress matrix from 92.1% (3,683/4,000) to <strong>96.7% (3,866/4,000, +4.6 pp; 94.0% at 5 cm + 180 ms)</strong>.
+          Every obstacle OBB, gate dimension, and tilt is replaced by simulated noisy range sensing for the <strong>frozen AnyClear policy (zero retraining)</strong> while ego-state, goal, disturbance, and (in the standard T3 suite) visibility flags remain simulator-provided; a separate depth-based synthetic-occlusion trigger achieves 0/225 clear triggers and 0/75 missed episodes yet reaches 8-tick low-speed exit in only 20/75 (Unified) and 43/75 (Pi) runs, and Train-12 passage drops to 157/180 (87.2%, Scout Mini T2: 0/5). Decoupled from sensor hardware—compatible with <strong>lightweight stereo RGB-D cameras</strong> on agile aerial drones, <strong>solid-state LiDAR / RGB-D</strong> on legged and ground robots, or <strong>imaging sonar</strong> subsea—noisy simulated 3D range returns (116°×84° FoV, <strong>σ = 1.5 cm</strong>, 3% dropout, 1% speckles, <strong>60 ms FIFO latency</strong>) fuse into an incremental local 3D ESDF (20.4 ms async map update) with online YZ-PCA aperture detection and Theorem 6 sphere covers. With analytical tree-ESDF pullback (2.72 ms Python), <strong>AnyClear-Unified (639K)</strong> lifts zero-privilege Real-12 from 83.5% (401/480) to <strong>90.4% (217/240, +6.9 pp; WAM-V 37.5%→95.0%)</strong>, Novel-3 to <strong>98.3% (59/60)</strong>, 12-riser stairs S1–S4 to <strong>100.0% (200/200)</strong>, 4 non-convex 3D worlds to <strong>100.0% (80/80)</strong>, unseen 7/14-DoF clutter to <strong>100.0% (32/32)</strong>, and the full 4,000-episode Noise×Latency stress matrix from 92.1% (3,683/4,000) to <strong>96.7% (3,866/4,000, +4.6 pp; 94.0% at 5 cm + 180 ms)</strong>.
         </p>
       </div>
 
@@ -847,7 +847,7 @@
         </div>
         <div class="sb-actions">
           <button id="p1ExpandFigBtn" class="fig-action-btn" type="button" data-i18n="sota_fig_expand">Expand Retina ↗</button>
-          <a href="assets/media/fig_p1_onboard_esdf.pdf?v=118" target="_blank" rel="noopener" class="fig-action-btn" data-i18n="sota_fig_pdf">Vector PDF ↗</a>
+          <a href="assets/media/fig_p1_onboard_esdf.pdf?v=119" target="_blank" rel="noopener" class="fig-action-btn" data-i18n="sota_fig_pdf">Vector PDF ↗</a>
         </div>
       </div>
 
@@ -960,7 +960,7 @@
         <div class="crow">
           <h4 data-i18n="side_r2_h">Supervision signal</h4>
           <div class="ccols">
-            <div><div class="cval" data-i18n="side_r2_bv">3M RL / Rules</div><div class="csub" data-i18n="side_r2_bs">model-free PPO stalls at 16.1% (bug-fixed)</div></div>
+            <div><div class="cval" data-i18n="side_r2_bv">3M RL / Rules</div><div class="csub" data-i18n="side_r2_bs">bug-fixed 3M BoT-PPO: 46.0% (legacy MLP-PPO: 16.1%)</div></div>
             <div><div class="cval accent" data-i18n="side_r2_ov">100% Teacher-Free</div><div class="csub" data-i18n="side_r2_os">Morse-homotopy Smooth-SAT &amp; 3D ESDF BPTT</div></div>
           </div>
         </div>
@@ -985,7 +985,7 @@
           <h4 data-i18n="side_r5_h">Real-gravity (−9.81 m/s²) 3-domain survival</h4>
           <div class="ccols">
             <div><div class="cval" data-i18n="side_r5_bv">37.1% / 16.7%</div><div class="csub" data-i18n="side_r5_bs">Geom-Only (100% ground tip-over)</div></div>
-            <div><div class="cval accent" data-i18n="side_r5_ov">90.7% / 94.4%</div><div class="csub" data-i18n="side_r5_os">Theorem 9 Wrench-CBF (0% tip-over; 90.0% / 91.7% Unified)</div></div>
+            <div><div class="cval accent" data-i18n="side_r5_ov">71/85 Pass · 55/55 T3</div><div class="csub" data-i18n="side_r5_os">Unified 90.0% (126/140) &amp; Froude 33/36 (Pi 127/140 &amp; 34/36; WAM-V −25/−15 pp)</div></div>
           </div>
         </div>
 
@@ -1062,7 +1062,7 @@
       <p class="affil" data-i18n="cite_affil">School of Automation, Beijing Institute of Technology, Beijing, China · Code &amp; Weights Coming Soon</p>
 
       <div class="paper-btns">
-        <a class="btn" href="assets/AnyClear_arXiv_v1.pdf?v=118" target="_blank" rel="noopener" data-i18n="cite_theory_pdf">Paper PDF</a>
+        <a class="btn" href="assets/AnyClear_arXiv_v1.pdf?v=119" target="_blank" rel="noopener" data-i18n="cite_theory_pdf">Paper PDF</a>
         <button class="btn outline" data-open-film data-i18n="cite_video">Supplementary Video 1</button>
       </div>
 
@@ -1108,10 +1108,10 @@
 
   <script src="assets/data/anyclear_site_data.js?v=97"></script>
   <script src="assets/data/anyclear_weights_v3.js?v=97"></script>
-  <script src="assets/data/anyclear_theory_data.js?v=118"></script>
+  <script src="assets/data/anyclear_theory_data.js?v=119"></script>
   <script src="assets/data/anyclear_sota_planners.js?v=97"></script>
   <script src="assets/data/anyclear_p1_onboard.js?v=97"></script>
-  <script src="assets/js/i18n.js?v=118"></script>
-  <script src="assets/js/site.js?v=118"></script>
+  <script src="assets/js/i18n.js?v=119"></script>
+  <script src="assets/js/site.js?v=119"></script>
 </body>
 </html>
