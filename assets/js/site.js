@@ -204,8 +204,8 @@
       cap: "<strong>Fig. 2 · Unified AnyClear architecture &amp; teacher-free differentiable training.</strong> (a) Boot-time URDF Auto-Encoder Φ<sub>ω</sub> (0.078 ms), single 639.2K unified policy π<sub>θ</sub> (4-layer FiLM + 2-layer Tree-GNN + 4-head attn + exact Reynolds <i>Z</i><sub>2</sub> symmetrization ½(<i>f</i>+<i>Sf</i>∘<i>R</i>) with 0.0 error + Jacobian projection <i>w</i><sub>k</sub>; 252 µs Go2 / 173–536 µs ARM64 C++17; compact 363K Π-MLP fast path 10.4 µs), and Froude-invariant real-gravity Wrench-CBF (0.14 µs C++17) before 200 Hz RK4 closed-loop execution. (b) Analytic BPTT across 256 heterogeneous URDFs/batch combining 3D ESDF ↔ Smooth-SAT clearance with Morse-index homotopy saddle escape and epistemic PNR halting."
     },
     fig1: {
-      img: "assets/media/fig1_anyclear_teaser.webp?v=122",
-      pdf: "assets/media/fig1_anyclear_teaser.pdf?v=122",
+      img: "assets/media/fig1_anyclear_teaser.webp?v=124",
+      pdf: "assets/media/fig1_anyclear_teaser.pdf?v=124",
       title: "Fig. 1 · AnyClear 15-URDF Cross-Embodiment Fleet & 1.16×10¹⁰× Mass-Span Overview",
       cap: "<strong>Fig. 1 · One unified differentiable body-schema policy across 15 heterogeneous URDFs and 1.16×10<sup>10</sup>× in mass.</strong> (a) All 12 real terrestrial, aerial, surface, and subsea platforms alongside 3 completely unseen zero-shot URDFs (Hexapod 6-Leg, Snake 3-Seg, 3,000 kg Forklift; 100.0% completion, 0.0% collision) and exact allometric Buckingham-Π invariance spanning 259 mg Harvard RoboBee X-Wing and 93 g Bat Bot B2 through 3,000 t Mega-Forklift (99.4% isometric across 4.17×10<sup>9</sup>×; 95.0% 4-tier bio-flapping). (b) Chronophotographic 3-pose strobes of emergent teacher-free 200 Hz RK4 whole-body 3D clearance across all four physical media."
     },
